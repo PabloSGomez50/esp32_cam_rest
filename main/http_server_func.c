@@ -1,0 +1,109 @@
+#include "http_server_func.h"
+
+static const char *TAG = "Esp32cam:Server";
+
+uint16_t g_time_value = 0;
+uint8_t g_move_x = 0, g_move_y = 0;
+uint8_t g_rel_x = 0, g_rel_y = 0;
+
+// ==== Handlers HTTP ====
+esp_err_t image_handler(httpd_req_t *req)
+{
+    camera_fb_t *fb = esp_camera_fb_get();
+    if (!fb) {
+        ESP_LOGE(TAG, "Camera capture failed");
+        httpd_resp_send_500(req);
+        return ESP_FAIL;
+    }
+
+    httpd_resp_set_type(req, "image/jpeg");
+    httpd_resp_send(req, (const char *)fb->buf, fb->len);
+    esp_camera_fb_return(fb);
+    return ESP_OK;
+}
+
+esp_err_t time_handler(httpd_req_t *req)
+{
+    char param[16];
+    if (httpd_req_get_url_query_str(req, param, sizeof(param)) == ESP_OK) {
+        char value_str[8];
+        if (httpd_query_key_value(param, "value", value_str, sizeof(value_str)) == ESP_OK) {
+            g_time_value = (uint16_t)atoi(value_str);
+            ESP_LOGI(TAG, "Time value set: %u", g_time_value);
+        }
+    }
+    httpd_resp_sendstr(req, "OK");
+    return ESP_OK;
+}
+
+esp_err_t move_handler(httpd_req_t *req)
+{
+    char query[32];
+    if (httpd_req_get_url_query_str(req, query, sizeof(query)) == ESP_OK) {
+        char x_str[8], y_str[8];
+        if (httpd_query_key_value(query, "x", x_str, sizeof(x_str)) == ESP_OK &&
+            httpd_query_key_value(query, "y", y_str, sizeof(y_str)) == ESP_OK) {
+            g_move_x = (uint8_t)atoi(x_str);
+            g_move_y = (uint8_t)atoi(y_str);
+            ESP_LOGI(TAG, "Move to: x=%u y=%u", g_move_x, g_move_y);
+        }
+    }
+    httpd_resp_sendstr(req, "OK");
+    return ESP_OK;
+}
+
+esp_err_t relative_handler(httpd_req_t *req)
+{
+    char query[32];
+    if (httpd_req_get_url_query_str(req, query, sizeof(query)) == ESP_OK) {
+        char x_str[8], y_str[8];
+        if (httpd_query_key_value(query, "x", x_str, sizeof(x_str)) == ESP_OK &&
+            httpd_query_key_value(query, "y", y_str, sizeof(y_str)) == ESP_OK) {
+            g_rel_x = (uint8_t)atoi(x_str);
+            g_rel_y = (uint8_t)atoi(y_str);
+            ESP_LOGI(TAG, "Relative move: x=%u y=%u", g_rel_x, g_rel_y);
+        }
+    }
+    httpd_resp_sendstr(req, "OK");
+    return ESP_OK;
+}
+
+// ==== Servidor Web ====
+
+httpd_handle_t start_webserver(void)
+{
+    httpd_config_t config = HTTPD_DEFAULT_CONFIG();
+    httpd_handle_t server = NULL;
+
+    if (httpd_start(&server, &config) == ESP_OK) {
+        httpd_uri_t image_uri = {
+            .uri = "/image",
+            .method = HTTP_GET,
+            .handler = image_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &image_uri);
+
+        httpd_uri_t time_uri = {
+            .uri = "/time",
+            .method = HTTP_GET,
+            .handler = time_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &time_uri);
+
+        httpd_uri_t move_uri = {
+            .uri = "/move",
+            .method = HTTP_GET,
+            .handler = move_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &move_uri);
+
+        httpd_uri_t rel_uri = {
+            .uri = "/relative",
+            .method = HTTP_GET,
+            .handler = relative_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &rel_uri);
+    }
+
+    return server;
+}
