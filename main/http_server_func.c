@@ -15,6 +15,7 @@ esp_err_t image_handler(httpd_req_t *req)
         httpd_resp_send_500(req);
         return ESP_FAIL;
     }
+    ESP_LOGI(TAG, "Picture taken! Its size was: %zu bytes", fb->len);
 
     httpd_resp_set_type(req, "image/jpeg");
     httpd_resp_send(req, (const char *)fb->buf, fb->len);
@@ -22,8 +23,10 @@ esp_err_t image_handler(httpd_req_t *req)
     return ESP_OK;
 }
 
+
 esp_err_t time_handler(httpd_req_t *req)
 {
+    ESP_LOGI(TAG, "Time handler called");
     char param[16];
     if (httpd_req_get_url_query_str(req, param, sizeof(param)) == ESP_OK) {
         char value_str[8];

@@ -1,35 +1,5 @@
-/**
- * This example takes a picture every 5s and print its size on serial monitor.
- */
-
-// =============================== SETUP ======================================
-
-// 1. Board setup (Uncomment):
-// #define BOARD_WROVER_KIT
-#define BOARD_ESP32CAM_AITHINKER
-// #define BOARD_ESP32S3_WROOM
-
-/**
- * 2. Kconfig setup
- *
- * If you have a Kconfig file, copy the content from
- *  https://github.com/espressif/esp32-camera/blob/master/Kconfig into it.
- * In case you haven't, copy and paste this Kconfig file inside the src directory.
- * This Kconfig file has definitions that allows more control over the camera and
- * how it will be initialized.
- */
-
-/**
- * 3. Enable PSRAM on sdkconfig:
- *
- * CONFIG_ESP32_SPIRAM_SUPPORT=y
- *
- * More info on
- * https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/kconfig.html#config-esp32-spiram-support
- */
-
 // ================================ CODE ======================================
-
+#include <stdio.h>
 #include <esp_log.h>
 #include <esp_system.h>
 #include <nvs_flash.h>
@@ -44,7 +14,9 @@
 #define portTICK_RATE_MS portTICK_PERIOD_MS
 #endif
 
+#include "esp_err.h"
 #include "esp_camera.h"
+#include "esp_psram.h"
 #include "esp_wifi.h"
 #include "esp_event.h"
 #include "esp_netif.h"
@@ -52,9 +24,12 @@
 
 #include "http_server_func.h"
 
-#define WIFI_SSID "ESP32-CAM"
-#define WIFI_PASS "12345678"
+#define AP_SSID "ESP32-CAM"
+#define AP_PASS "12345678"
 
+static const char *TAG = "Esp32cam:Main";
+
+#define BOARD_ESP32CAM_AITHINKER
 // ESP32Cam (AiThinker) PIN Map
 #ifdef BOARD_ESP32CAM_AITHINKER
 
@@ -78,86 +53,105 @@
 
 #endif
 
-static const char *TAG = "Esp32cam:Main";
-
-#if ESP_CAMERA_SUPPORTED
-static camera_config_t camera_config = {
-    .pin_pwdn = CAM_PIN_PWDN,
-    .pin_reset = CAM_PIN_RESET,
-    .pin_xclk = CAM_PIN_XCLK,
-    .pin_sccb_sda = CAM_PIN_SIOD,
-    .pin_sccb_scl = CAM_PIN_SIOC,
-
-    .pin_d7 = CAM_PIN_D7,
-    .pin_d6 = CAM_PIN_D6,
-    .pin_d5 = CAM_PIN_D5,
-    .pin_d4 = CAM_PIN_D4,
-    .pin_d3 = CAM_PIN_D3,
-    .pin_d2 = CAM_PIN_D2,
-    .pin_d1 = CAM_PIN_D1,
-    .pin_d0 = CAM_PIN_D0,
-    .pin_vsync = CAM_PIN_VSYNC,
-    .pin_href = CAM_PIN_HREF,
-    .pin_pclk = CAM_PIN_PCLK,
-
-    //XCLK 20MHz or 10MHz for OV2640 double FPS (Experimental)
-    .xclk_freq_hz = 20000000,
-    .ledc_timer = LEDC_TIMER_0,
-    .ledc_channel = LEDC_CHANNEL_0,
-
-    .pixel_format = PIXFORMAT_GRAYSCALE, // PIXFORMAT_RGB565 //YUV422,GRAYSCALE,RGB565,JPEG
-    .frame_size = FRAMESIZE_QVGA,    //QQVGA-UXGA, For ESP32, do not use sizes above QVGA when not JPEG. The performance of the ESP32-S series has improved a lot, but JPEG mode always gives better frame rates.
-
-    .jpeg_quality = 12, //0-63, for OV series camera sensors, lower number means higher quality
-    .fb_count = 1,       //When jpeg mode is used, if fb_count more than one, the driver will work in continuous mode.
-    .fb_location = CAMERA_FB_IN_PSRAM,
-    .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
-};
-
-static esp_err_t init_camera(void)
+void init_softap(void);
+void init_camera(void)
+// void camera_task(void *pvParameters)
 {
-    //initialize the camera
-    esp_err_t err = esp_camera_init(&camera_config);
-    if (err != ESP_OK)
-    {
-        ESP_LOGE(TAG, "Camera Init Failed");
-        return err;
+    ESP_LOGI(TAG, "Inicializando cámara...");
+
+    camera_config_t config = {
+        .pin_pwdn = CAM_PIN_PWDN,
+        .pin_reset = CAM_PIN_RESET,
+        .pin_xclk = CAM_PIN_XCLK,
+        .pin_sccb_sda = CAM_PIN_SIOD,
+        .pin_sccb_scl = CAM_PIN_SIOC,
+
+        .pin_d7 = CAM_PIN_D7,
+        .pin_d6 = CAM_PIN_D6,
+        .pin_d5 = CAM_PIN_D5,
+        .pin_d4 = CAM_PIN_D4,
+        .pin_d3 = CAM_PIN_D3,
+        .pin_d2 = CAM_PIN_D2,
+        .pin_d1 = CAM_PIN_D1,
+        .pin_d0 = CAM_PIN_D0,
+        .pin_vsync = CAM_PIN_VSYNC,
+        .pin_href = CAM_PIN_HREF,
+        .pin_pclk = CAM_PIN_PCLK,
+
+        .xclk_freq_hz = 20000000,
+        .ledc_timer = LEDC_TIMER_0,
+        .ledc_channel = LEDC_CHANNEL_0,
+
+        // .pixel_format = PIXFORMAT_RGB565,
+        .pixel_format = PIXFORMAT_JPEG,
+        .frame_size = FRAMESIZE_VGA,
+        // .frame_size = FRAMESIZE_HD,
+
+        .jpeg_quality = 10,
+        .fb_count = 1,
+        .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
+        // .grab_mode = CAMERA_GRAB_LATEST
+    };
+
+    // Usa PSRAM si está disponible
+    if (esp_psram_get_size() > 0) {
+        config.fb_location = CAMERA_FB_IN_PSRAM;
+        ESP_LOGI(TAG, "Usando PSRAM para los frame buffers");
     }
 
-    return ESP_OK;
-}
-#endif
+    esp_err_t err = esp_camera_init(&config);
+    if (err != ESP_OK) {
+        ESP_LOGE(TAG, "Fallo al iniciar la cámara: %s", esp_err_to_name(err));
+        vTaskDelete(NULL);
+    }
 
-void init_softap(void);
+    ESP_LOGI(TAG, "Cámara inicializada correctamente");
+    vTaskDelete(NULL);
+}
+
+void http_server_task(void *pvParameters)
+{
+    ESP_LOGI(TAG, "Inicializando Access Point...");
+    init_softap();
+    vTaskDelay(1000 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
+    ESP_LOGI(TAG, "Inicializando servidor HTTP...");
+    start_webserver();
+    vTaskDelay(1000 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
+    init_camera();
+    vTaskDelete(NULL);
+}
+
 
 void app_main(void)
 {
     ESP_ERROR_CHECK(nvs_flash_init());
-    init_softap();
-    
-    ESP_LOGI(TAG, "Starting web server...");
-    start_webserver();
-#if ESP_CAMERA_SUPPORTED
-    if(ESP_OK != init_camera()) {
-        return;
+    ESP_LOGI(TAG, "Inicio del sistema");
+    // Tarea para el servidor
+    xTaskCreatePinnedToCore(
+        http_server_task,
+        "HTTPServerTask",
+        4096 * 2,
+        NULL,
+        3,
+        NULL,
+        1
+    );
+    // Tarea para la cámara
+    // xTaskCreatePinnedToCore(
+    //     camera_task,
+    //     "CameraTask",
+    //     4096 * 3, // stack
+    //     NULL,
+    //     3,
+    //     NULL,
+    //     1 // Core 1 (dejar core 0 para WiFi/BT)
+    // );
+
+    while(1) {
+        // Mantiene el programa en ejecución
+        ESP_LOGI(TAG, "Sistema en ejecución...");
+        vTaskDelay(2000 / portTICK_RATE_MS);
     }
-    return;
-
-    while (1)
-    {
-        ESP_LOGI(TAG, "Taking picture...");
-        camera_fb_t *pic = esp_camera_fb_get();
-
-        // use pic->buf to access the image
-        ESP_LOGI(TAG, "Picture taken! Its size was: %zu bytes", pic->len);
-        esp_camera_fb_return(pic);
-
-        vTaskDelay(5000 / portTICK_RATE_MS);
-    }
-#else
-    ESP_LOGE(TAG, "Camera support is not available for this chip");
-    return;
-#endif
 }
 
 
@@ -173,15 +167,15 @@ void init_softap(void)
 
     wifi_config_t ap_config = {
         .ap = {
-            .ssid = WIFI_SSID,
-            .ssid_len = strlen(WIFI_SSID),
-            .password = WIFI_PASS,
+            .ssid = AP_SSID,
+            .ssid_len = strlen(AP_SSID),
+            .password = AP_PASS,
             .max_connection = 4,
             .authmode = WIFI_AUTH_WPA_WPA2_PSK
         },
     };
 
-    if (strlen(WIFI_PASS) == 0) {
+    if (strlen(AP_PASS) == 0) {
         ap_config.ap.authmode = WIFI_AUTH_OPEN;
     }
 
@@ -189,5 +183,5 @@ void init_softap(void)
     esp_wifi_set_config(WIFI_IF_AP, &ap_config);
     esp_wifi_start();
 
-    ESP_LOGI("WiFi", "Access Point started. SSID:%s, Password:%s", WIFI_SSID, WIFI_PASS);
+    ESP_LOGI("WiFi", "Access Point started. SSID:%s, Password:%s", AP_SSID, AP_PASS);
 }
