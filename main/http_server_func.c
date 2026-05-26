@@ -3,7 +3,7 @@
 static const char *TAG = "Esp32cam:Server";
 
 uint16_t g_time_value = 0;
-uint8_t g_move_x = 0, g_move_y = 0;
+uint8_t g_move_x = 100, g_move_y = 100;
 uint8_t g_rel_x = 0, g_rel_y = 0;
 
 // ==== Handlers HTTP ====
@@ -102,7 +102,7 @@ httpd_handle_t start_webserver(void)
 
         httpd_uri_t rel_uri = {
             .uri = "/relative",
-            .method = HTTP_GET,
+            .method = HTTP_POST,
             .handler = relative_handler,
             .user_ctx = NULL};
         httpd_register_uri_handler(server, &rel_uri);

@@ -23,11 +23,17 @@
 #include "esp_mac.h"
 
 #include "http_server_func.h"
+#include "espidf_pwm.h"
 
 #define AP_SSID "ESP32-CAM"
 #define AP_PASS "12345678"
 
 static const char *TAG = "Esp32cam:Main";
+ledc_channel_config_t ch_x;
+ledc_channel_config_t ch_y;
+
+#define SERVO_X_GPIO 12
+#define SERVO_Y_GPIO 13
 
 #define BOARD_ESP32CAM_AITHINKER
 // ESP32Cam (AiThinker) PIN Map
@@ -113,10 +119,10 @@ void http_server_task(void *pvParameters)
 {
     ESP_LOGI(TAG, "Inicializando Access Point...");
     init_softap();
-    vTaskDelay(1000 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
+    vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
     ESP_LOGI(TAG, "Inicializando servidor HTTP...");
     start_webserver();
-    vTaskDelay(1000 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
+    vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
     init_camera();
     vTaskDelete(NULL);
 }
@@ -125,6 +131,10 @@ void http_server_task(void *pvParameters)
 void app_main(void)
 {
     ESP_ERROR_CHECK(nvs_flash_init());
+    init_pwm_timer(PWM_TIMER_FREQ_HZ, PWM_TIMER_NUM);
+    ESP_LOGI(TAG, "Inicializando canales PWM");
+    init_pwm_channel(&ch_x, SERVO_X_GPIO, PWM_A_CHANNEL, PWM_TIMER_NUM);
+    init_pwm_channel(&ch_y, SERVO_Y_GPIO, PWM_B_CHANNEL, PWM_TIMER_NUM);
     ESP_LOGI(TAG, "Inicio del sistema");
     // Tarea para el servidor
     xTaskCreatePinnedToCore(
@@ -136,21 +146,13 @@ void app_main(void)
         NULL,
         1
     );
-    // Tarea para la cámara
-    // xTaskCreatePinnedToCore(
-    //     camera_task,
-    //     "CameraTask",
-    //     4096 * 3, // stack
-    //     NULL,
-    //     3,
-    //     NULL,
-    //     1 // Core 1 (dejar core 0 para WiFi/BT)
-    // );
 
     while(1) {
         // Mantiene el programa en ejecución
         ESP_LOGI(TAG, "Sistema en ejecución...");
-        vTaskDelay(2000 / portTICK_RATE_MS);
+        set_pwm_duty(&ch_x, angle_to_wrap(g_move_x));
+        set_pwm_duty(&ch_y, angle_to_wrap(g_move_y));
+        vTaskDelay(500 / portTICK_RATE_MS);
     }
 }
 
@@ -171,13 +173,9 @@ void init_softap(void)
             .ssid_len = strlen(AP_SSID),
             .password = AP_PASS,
             .max_connection = 4,
-            .authmode = WIFI_AUTH_WPA_WPA2_PSK
+            .authmode = (strlen(AP_PASS) == 0) ? WIFI_AUTH_OPEN : WIFI_AUTH_WPA_WPA2_PSK
         },
     };
-
-    if (strlen(AP_PASS) == 0) {
-        ap_config.ap.authmode = WIFI_AUTH_OPEN;
-    }
 
     esp_wifi_set_mode(WIFI_MODE_AP);
     esp_wifi_set_config(WIFI_IF_AP, &ap_config);

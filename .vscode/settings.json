@@ -9,10 +9,12 @@
   "idf.customExtraVars": {
     "IDF_TARGET": "esp32"
   },
-  "idf.portWin": "COM5",
+  "idf.portWin": "COM3",
   "idf.flashType": "UART",
   "files.associations": {
     "*.mpy": "python",
-    "http_server_func.h": "c"
-  }
+    "http_server_func.h": "c",
+    "espidf_pwm.h": "c"
+  },
+  "idf.currentSetup": "c:\\Espressif\\frameworks\\esp-idf-v5.4.1"
 }
