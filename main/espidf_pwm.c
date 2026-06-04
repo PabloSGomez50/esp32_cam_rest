@@ -36,7 +36,7 @@ void set_pwm_duty(ledc_channel_config_t *pwm_ch, uint16_t duty) {
 
 uint16_t angle_to_wrap(uint8_t angle)
 {
-    if (angle < 0 || angle > 180)
+    if (angle > 180)
     {
         return PWM_MAX_DUTY / 2; // Invalid angle, return 0 wrap value
     }

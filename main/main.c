@@ -21,6 +21,7 @@
 #include "esp_event.h"
 #include "esp_netif.h"
 #include "esp_mac.h"
+#include "Wireless/Wireless.h"
 
 #include "http_server_func.h"
 #include "espidf_pwm.h"
@@ -93,8 +94,8 @@ void init_camera(void)
         .frame_size = FRAMESIZE_VGA,
         // .frame_size = FRAMESIZE_HD,
 
-        .jpeg_quality = 10,
-        .fb_count = 1,
+        .jpeg_quality = 5,
+        .fb_count = 2,
         .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
         // .grab_mode = CAMERA_GRAB_LATEST
     };
@@ -118,7 +119,8 @@ void init_camera(void)
 void http_server_task(void *pvParameters)
 {
     ESP_LOGI(TAG, "Inicializando Access Point...");
-    init_softap();
+    // init_softap();
+    connect_to_wifi();
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
     ESP_LOGI(TAG, "Inicializando servidor HTTP...");
     start_webserver();

@@ -1,5 +1,6 @@
 #include "http_server_func.h"
 
+
 static const char *TAG = "Esp32cam:Server";
 
 uint16_t g_time_value = 0;
@@ -39,10 +40,15 @@ esp_err_t time_handler(httpd_req_t *req)
     return ESP_OK;
 }
 
+esp_err_t ping_handler(httpd_req_t *req){
+    httpd_resp_sendstr(req, "OK");
+    return ESP_OK;
+}
+
 esp_err_t move_handler(httpd_req_t *req)
 {
     char query[32];
-    if (httpd_req_get_url_query_str(req, query, sizeof(query)) == ESP_OK) {
+    if(httpd_req_get_url_query_str(req, query, sizeof(query)) == ESP_OK) {
         char x_str[8], y_str[8];
         if (httpd_query_key_value(query, "x", x_str, sizeof(x_str)) == ESP_OK &&
             httpd_query_key_value(query, "y", y_str, sizeof(y_str)) == ESP_OK) {
@@ -50,7 +56,7 @@ esp_err_t move_handler(httpd_req_t *req)
             g_move_y = (uint8_t)atoi(y_str);
             ESP_LOGI(TAG, "Move to: x=%u y=%u", g_move_x, g_move_y);
         }
-    }
+    }   
     httpd_resp_sendstr(req, "OK");
     return ESP_OK;
 }
@@ -106,6 +112,14 @@ httpd_handle_t start_webserver(void)
             .handler = relative_handler,
             .user_ctx = NULL};
         httpd_register_uri_handler(server, &rel_uri);
+
+        httpd_uri_t ping = {
+            .uri = "/ping",
+            .method = HTTP_GET,
+            .handler = ping_handler,
+            .user_ctx = NULL
+        };
+        httpd_register_uri_handler(server, &ping);
     }
 
     return server;

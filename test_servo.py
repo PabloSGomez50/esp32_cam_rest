@@ -1,6 +1,6 @@
 import requests
 
-url = "http://192.168.4.1"
+url = "http://192.168.1.54"
 
 def move_servos(angle_x: int, angle_y: int):
     print("Send data")
