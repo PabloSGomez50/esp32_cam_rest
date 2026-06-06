@@ -94,7 +94,7 @@ void init_camera(void)
         .frame_size = FRAMESIZE_VGA,
         // .frame_size = FRAMESIZE_HD,
 
-        .jpeg_quality = 15,
+        .jpeg_quality = 20,
         .fb_count = 2,
         .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
         // .grab_mode = CAMERA_GRAB_LATEST
@@ -127,7 +127,6 @@ void http_server_task(void *pvParameters)
     start_webserver();
     start_control_server();
     ESP_LOGI(TAG, "=> Main Stream/API server running on port 80");
-    ESP_LOGI(TAG, "=> Control API server running on port 81");
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
     init_camera();
     vTaskDelete(NULL);

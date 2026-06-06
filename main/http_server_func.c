@@ -166,6 +166,7 @@ httpd_handle_t start_webserver(void)
         };
         httpd_register_uri_handler(server, &ping);
 
+        ESP_LOGI(TAG, "Registro de rutas exitoso en puerto 80");
     }
 
     return server;
@@ -175,7 +176,7 @@ httpd_handle_t start_control_server(void)
 {
     httpd_config_t config = HTTPD_DEFAULT_CONFIG();
     config.server_port = 81;
-    config.ctrl_port = 32769; // Different control port for second instance
+    config.ctrl_port = 32769; // Use a different control port for the second server
     httpd_handle_t server = NULL;
 
     if (httpd_start(&server, &config) == ESP_OK) {
@@ -193,7 +194,8 @@ httpd_handle_t start_control_server(void)
             .user_ctx = NULL};
         httpd_register_uri_handler(server, &rel_uri);
 
-        ESP_LOGI(TAG, "Registro de /move y /relative exitoso en puerto 81");
+        ESP_LOGI(TAG, "Registro de rutas de control exitoso en puerto 81");
     }
+
     return server;
-}
+}
