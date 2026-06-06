@@ -10,8 +10,8 @@
 #define PWM_MIN_WRAP 546
 #define PWM_TIMER_FREQ_HZ 50
 
-#define PWM_A_CHANNEL LEDC_CHANNEL_0
-#define PWM_B_CHANNEL LEDC_CHANNEL_1
+#define PWM_A_CHANNEL LEDC_CHANNEL_2
+#define PWM_B_CHANNEL LEDC_CHANNEL_3
 
 
 void init_pwm_timer(uint16_t freq_hz, ledc_timer_t timer_num);

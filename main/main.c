@@ -85,7 +85,7 @@ void init_camera(void)
         .pin_href = CAM_PIN_HREF,
         .pin_pclk = CAM_PIN_PCLK,
 
-        .xclk_freq_hz = 20000000,
+        .xclk_freq_hz = 10000000,
         .ledc_timer = LEDC_TIMER_0,
         .ledc_channel = LEDC_CHANNEL_0,
 
@@ -94,10 +94,11 @@ void init_camera(void)
         .frame_size = FRAMESIZE_VGA,
         // .frame_size = FRAMESIZE_HD,
 
-        .jpeg_quality = 5,
+        .jpeg_quality = 15,
         .fb_count = 2,
         .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
         // .grab_mode = CAMERA_GRAB_LATEST
+        .fb_location = CAMERA_FB_IN_PSRAM
     };
 
     // Usa PSRAM si está disponible
@@ -124,6 +125,9 @@ void http_server_task(void *pvParameters)
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
     ESP_LOGI(TAG, "Inicializando servidor HTTP...");
     start_webserver();
+    start_control_server();
+    ESP_LOGI(TAG, "=> Main Stream/API server running on port 80");
+    ESP_LOGI(TAG, "=> Control API server running on port 81");
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
     init_camera();
     vTaskDelete(NULL);
@@ -149,12 +153,30 @@ void app_main(void)
         1
     );
 
+    uint8_t current_x = g_move_x;
+    uint8_t current_y = g_move_y;
+    int tick_count = 0;
     while(1) {
-        // Mantiene el programa en ejecución
-        ESP_LOGI(TAG, "Sistema en ejecución...");
-        set_pwm_duty(&ch_x, angle_to_wrap(g_move_x));
-        set_pwm_duty(&ch_y, angle_to_wrap(g_move_y));
-        vTaskDelay(500 / portTICK_RATE_MS);
+        if (tick_count % 50 == 0) {
+            ESP_LOGI(TAG, "Sistema en ejecución... (x:%d, y:%d) -> target(x:%d, y:%d)", current_x, current_y, g_move_x, g_move_y);
+        }
+        tick_count++;
+
+        if (g_move_x > 180) g_move_x = 180;
+        if (g_move_y > 180) g_move_y = 180;
+
+        if (current_x < g_move_x) current_x++;
+        else if (current_x > g_move_x) current_x--;
+
+        if (current_y < g_move_y) current_y++;
+        else if (current_y > g_move_y) current_y--;
+
+        if (current_x > 180) current_x = 180;
+        if (current_y > 180) current_y = 180;
+
+        set_pwm_duty(&ch_x, angle_to_wrap(current_x));
+        set_pwm_duty(&ch_y, angle_to_wrap(current_y));
+        vTaskDelay(20 / portTICK_RATE_MS);
     }
 }
 
