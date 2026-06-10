@@ -124,6 +124,7 @@ void http_server_task(void *pvParameters)
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el AP esté listo
     ESP_LOGI(TAG, "Inicializando servidor HTTP...");
     start_webserver();
+    start_control_server();
     vTaskDelay(500 / portTICK_RATE_MS); // Espera un momento para que el servidor esté listo
     init_camera();
     vTaskDelete(NULL);

@@ -14,4 +14,5 @@ extern uint8_t g_rel_x, g_rel_y;
 
 
 httpd_handle_t start_webserver(void);
+httpd_handle_t start_control_server(void);
 #endif // HTTP_SERVER_FUNC_H
