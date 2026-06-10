@@ -139,12 +139,13 @@ httpd_handle_t start_webserver(void)
             .user_ctx = NULL};
         httpd_register_uri_handler(server, &move_uri);
 
-        httpd_uri_t rel_uri = {
-            .uri = "/relative",
-            .method = HTTP_POST,
-            .handler = relative_handler,
-            .user_ctx = NULL};
-        httpd_register_uri_handler(server, &rel_uri);
+        httpd_uri_t ping = {
+            .uri = "/ping",
+            .method = HTTP_GET,
+            .handler = ping_handler,
+            .user_ctx = NULL
+        };
+        httpd_register_uri_handler(server, &ping);
 
         httpd_uri_t stream_uri = {
             .uri = "/stream",
@@ -165,13 +166,12 @@ httpd_handle_t start_control_server(void)
     httpd_handle_t server = NULL;
 
     if (httpd_start(&server, &config) == ESP_OK) {
-        httpd_uri_t ping = {
-            .uri = "/ping",
-            .method = HTTP_GET,
-            .handler = ping_handler,
-            .user_ctx = NULL
-        };
-        httpd_register_uri_handler(server, &ping);
+        httpd_uri_t rel_uri = {
+            .uri = "/relative",
+            .method = HTTP_POST,
+            .handler = relative_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &rel_uri);
     }
 
     return server;
