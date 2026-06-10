@@ -53,8 +53,14 @@ esp_err_t move_handler(httpd_req_t *req)
         char x_str[8], y_str[8];
         if (httpd_query_key_value(query, "x", x_str, sizeof(x_str)) == ESP_OK &&
             httpd_query_key_value(query, "y", y_str, sizeof(y_str)) == ESP_OK) {
-            g_move_x = (uint8_t)atoi(x_str);
-            g_move_y = (uint8_t)atoi(y_str);
+            int target_x = atoi(x_str);
+            int target_y = atoi(y_str);
+            if (target_x < 0) target_x = 0;
+            if (target_x > 180) target_x = 180;
+            if (target_y < 0) target_y = 0;
+            if (target_y > 180) target_y = 180;
+            g_move_x = (uint8_t)target_x;
+            g_move_y = (uint8_t)target_y;
             ESP_LOGI(TAG, "Move to: x=%u y=%u", g_move_x, g_move_y);
         }
     }   
@@ -69,9 +75,19 @@ esp_err_t relative_handler(httpd_req_t *req)
         char x_str[8], y_str[8];
         if (httpd_query_key_value(query, "x", x_str, sizeof(x_str)) == ESP_OK &&
             httpd_query_key_value(query, "y", y_str, sizeof(y_str)) == ESP_OK) {
-            g_rel_x = (uint8_t)atoi(x_str);
-            g_rel_y = (uint8_t)atoi(y_str);
-            ESP_LOGI(TAG, "Relative move: x=%u y=%u", g_rel_x, g_rel_y);
+            int offset_x = atoi(x_str);
+            int offset_y = atoi(y_str);
+            int new_x = (int)g_move_x + offset_x;
+            int new_y = (int)g_move_y + offset_y;
+            
+            if (new_x < 0) new_x = 0;
+            if (new_x > 180) new_x = 180;
+            if (new_y < 0) new_y = 0;
+            if (new_y > 180) new_y = 180;
+            
+            g_move_x = (uint8_t)new_x;
+            g_move_y = (uint8_t)new_y;
+            ESP_LOGI(TAG, "Relative move: offset_x=%d offset_y=%d -> x=%u y=%u", offset_x, offset_y, g_move_x, g_move_y);
         }
     }
     httpd_resp_sendstr(req, "OK");

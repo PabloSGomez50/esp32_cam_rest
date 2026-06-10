@@ -33,4 +33,4 @@ def move_servos_relative(offset_x: int, offset_y: int):
 
 # move_servos(169, 67)
 
-move_servos_relative(0, 0)
+move_servos_relative(10, -10)
