@@ -1,5 +1,6 @@
 #include "http_server_func.h"
-
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 
 static const char *TAG = "Esp32cam:Server";
 
@@ -77,11 +78,43 @@ esp_err_t relative_handler(httpd_req_t *req)
     return ESP_OK;
 }
 
+esp_err_t stream_handler(httpd_req_t *req) {
+    char part_buf[128];
+    esp_err_t res = httpd_resp_set_type(req, "multipart/x-mixed-replace;boundary=123456789000000000000987654321");
+    if (res != ESP_OK) return res;
+
+    int fail_count = 0;
+    while (true) {
+        camera_fb_t *fb = esp_camera_fb_get();
+        if (!fb) { 
+            ESP_LOGE(TAG, "Stream: Fallo al capturar"); 
+            fail_count++;
+            if (fail_count > 3) { res = ESP_FAIL; break; }
+            vTaskDelay(pdMS_TO_TICKS(30)); 
+            continue; 
+        }
+        fail_count = 0;
+        
+        size_t hlen = snprintf(part_buf, 128, "\r\n--123456789000000000000987654321\r\nContent-Type: image/jpeg\r\nContent-Length: %zu\r\n\r\n", fb->len);
+        res = httpd_resp_send_chunk(req, part_buf, hlen);
+        if (res == ESP_OK) res = httpd_resp_send_chunk(req, (const char *)fb->buf, fb->len);
+        esp_camera_fb_return(fb);
+
+        if (res != ESP_OK) break; // Si el cliente se desconectó
+        
+        // PAUSA VITAL: Permite que el WiFi siga funcionando
+        vTaskDelay(pdMS_TO_TICKS(50));
+    }
+    return res;
+}
+
 // ==== Servidor Web ====
 
 httpd_handle_t start_webserver(void)
 {
     httpd_config_t config = HTTPD_DEFAULT_CONFIG();
+    config.stack_size = 8192;
+    config.max_open_sockets = 3;
     httpd_handle_t server = NULL;
 
     if (httpd_start(&server, &config) == ESP_OK) {
@@ -120,6 +153,13 @@ httpd_handle_t start_webserver(void)
             .user_ctx = NULL
         };
         httpd_register_uri_handler(server, &ping);
+
+        httpd_uri_t stream_uri = {
+            .uri = "/stream",
+            .method = HTTP_GET,
+            .handler = stream_handler,
+            .user_ctx = NULL};
+        httpd_register_uri_handler(server, &stream_uri);
     }
 
     return server;

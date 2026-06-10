@@ -94,8 +94,8 @@ void init_camera(void)
         .frame_size = FRAMESIZE_VGA,
         // .frame_size = FRAMESIZE_HD,
 
-        .jpeg_quality = 5,
-        .fb_count = 2,
+        .jpeg_quality = 20,
+        .fb_count = 1,
         .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
         // .grab_mode = CAMERA_GRAB_LATEST
     };
