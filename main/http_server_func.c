@@ -174,21 +174,21 @@ httpd_handle_t start_webserver(void)
     return server;
 }
 
-httpd_handle_t start_control_server(void)
-{
-    httpd_config_t config = HTTPD_DEFAULT_CONFIG();
-    config.server_port = 81;
-    config.ctrl_port = 32769; // Evita conflicto de puertos internos
-    httpd_handle_t server = NULL;
+    httpd_handle_t start_control_server(void)
+    {
+        httpd_config_t config = HTTPD_DEFAULT_CONFIG();
+        config.server_port = 81;
+        config.ctrl_port = 32769; // Evita conflicto de puertos internos
+        httpd_handle_t server = NULL;
 
-    if (httpd_start(&server, &config) == ESP_OK) {
-        httpd_uri_t rel_uri = {
-            .uri = "/relative",
-            .method = HTTP_POST,
-            .handler = relative_handler,
-            .user_ctx = NULL};
-        httpd_register_uri_handler(server, &rel_uri);
+        if (httpd_start(&server, &config) == ESP_OK) {
+            httpd_uri_t rel_uri = {
+                .uri = "/relative",
+                .method = HTTP_GET,
+                .handler = relative_handler,
+                .user_ctx = NULL};
+            httpd_register_uri_handler(server, &rel_uri);
+        }
+
+        return server;
     }
-
-    return server;
-}

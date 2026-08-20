@@ -1,5 +1,6 @@
 // ================================ CODE ======================================
 #include <stdio.h>
+#include <stdlib.h>
 #include <esp_log.h>
 #include <esp_system.h>
 #include <nvs_flash.h>
@@ -33,9 +34,9 @@ static const char *TAG = "Esp32cam:Main";
 ledc_channel_config_t ch_x;
 ledc_channel_config_t ch_y;
 
-#define SERVO_X_GPIO 12
+#define SERVO_X_GPIO 12 
 #define SERVO_Y_GPIO 13
-
+ 
 #define BOARD_ESP32CAM_AITHINKER
 // ESP32Cam (AiThinker) PIN Map
 #ifdef BOARD_ESP32CAM_AITHINKER
@@ -91,13 +92,13 @@ void init_camera(void)
 
         // .pixel_format = PIXFORMAT_RGB565,
         .pixel_format = PIXFORMAT_JPEG,
-        .frame_size = FRAMESIZE_VGA,
-        // .frame_size = FRAMESIZE_HD,
+        .frame_size = FRAMESIZE_VGA, // 640x480
+        // .frame_size = FRAMESIZE_SVGA,
 
-        .jpeg_quality = 20,
-        .fb_count = 1,
-        .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
-        // .grab_mode = CAMERA_GRAB_LATEST
+        .jpeg_quality = 12, // Menor número = Mejor calidad y menos bloques (10-63)
+        .fb_count = 2,      // 2 buffers para evitar cuellos de botella
+        // .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
+        .grab_mode = CAMERA_GRAB_LATEST // Obliga a entregar el cuadro más reciente (baja la latencia)
     };
 
     // Usa PSRAM si está disponible
@@ -110,6 +111,13 @@ void init_camera(void)
     if (err != ESP_OK) {
         ESP_LOGE(TAG, "Fallo al iniciar la cámara: %s", esp_err_to_name(err));
         vTaskDelete(NULL);
+    }
+
+    // Configurar el sensor OV3660 para rotar la imagen 180 grados
+    sensor_t *s = esp_camera_sensor_get();
+    if (s != NULL) {
+        s->set_vflip(s, 1);   // Voltear verticalmente
+        s->set_hmirror(s, 1); // Espejo horizontal (para mantener izquierda/derecha correctas)
     }
 
     ESP_LOGI(TAG, "Cámara inicializada correctamente");
@@ -150,12 +158,54 @@ void app_main(void)
         1
     );
 
+    uint8_t current_x = g_move_x;
+    uint8_t current_y = g_move_y;
+    int tick_count = 0;
+
     while(1) {
-        // Mantiene el programa en ejecución
-        ESP_LOGI(TAG, "Sistema en ejecución...");
-        set_pwm_duty(&ch_x, angle_to_wrap(g_move_x));
-        set_pwm_duty(&ch_y, angle_to_wrap(g_move_y));
-        vTaskDelay(500 / portTICK_RATE_MS);
+        if (tick_count % 66 == 0) { // Loguea aprox cada 1 segundo (66 * 15ms)
+            ESP_LOGI(TAG, "Servo... current(%d, %d) -> target(%d, %d)", current_x, current_y, g_move_x, g_move_y);
+        }
+        tick_count++;
+
+        // --- INTERPOLACIÓN PROPORCIONAL EJE X (Pan) ---
+        int diff_x = g_move_x - current_x;
+        int abs_diff_x = abs(diff_x);
+        int step_x = 1; // Por defecto mueve despacio para ajustar
+
+        // Suavizamos el tirón: máximo salta 3 grados en vez de 5
+        if (abs_diff_x > 25) step_x = 3;
+        else if (abs_diff_x > 10) step_x = 2;
+
+        if (diff_x > 0) {
+            current_x += step_x;
+            if (current_x > g_move_x) current_x = g_move_x; // Evitar pasarse
+        } else if (diff_x < 0) {
+            current_x -= step_x;
+            if (current_x < g_move_x) current_x = g_move_x;
+        }
+
+        // --- INTERPOLACIÓN PROPORCIONAL EJE Y (Tilt) ---
+        int diff_y = g_move_y - current_y;
+        int abs_diff_y = abs(diff_y);
+        int step_y = 1;
+
+        if (abs_diff_y > 25) step_y = 3;
+        else if (abs_diff_y > 10) step_y = 2;
+
+        if (diff_y > 0) {
+            current_y += step_y;
+            if (current_y > g_move_y) current_y = g_move_y;
+        } else if (diff_y < 0) {
+            current_y -= step_y;
+            if (current_y < g_move_y) current_y = g_move_y;
+        }
+
+        set_pwm_duty(&ch_x, angle_to_wrap(current_x));
+        set_pwm_duty(&ch_y, angle_to_wrap(current_y));
+        
+        // Relajamos el loop a 50ms para evitar picos de corriente (Brownout)
+        vTaskDelay(50 / portTICK_RATE_MS);
     }
 }
 

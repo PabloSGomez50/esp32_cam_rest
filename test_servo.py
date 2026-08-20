@@ -19,7 +19,7 @@ def move_servos(angle_x: int, angle_y: int):
 
 def move_servos_relative(offset_x: int, offset_y: int):
     print(f"Enviando movimiento relativo: x={offset_x}, y={offset_y}")
-    r = requests.post(
+    r = requests.get(
         control_url + "/relative",
         params={
             "x": offset_x,
