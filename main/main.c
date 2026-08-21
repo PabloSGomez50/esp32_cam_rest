@@ -31,6 +31,7 @@
 #define AP_PASS "12345678"
 
 static const char *TAG = "Esp32cam:Main";
+SemaphoreHandle_t servo_move_sem = NULL;
 ledc_channel_config_t ch_x;
 ledc_channel_config_t ch_y;
 
@@ -158,54 +159,26 @@ void app_main(void)
         1
     );
 
-    uint8_t current_x = g_move_x;
-    uint8_t current_y = g_move_y;
-    int tick_count = 0;
+    servo_move_sem = xSemaphoreCreateBinary();
+
+    // Mover a la posición inicial
+    set_pwm_duty(&ch_x, angle_to_wrap(g_move_x));
+    set_pwm_duty(&ch_y, angle_to_wrap(g_move_y));
 
     while(1) {
-        if (tick_count % 66 == 0) { // Loguea aprox cada 1 segundo (66 * 15ms)
-            ESP_LOGI(TAG, "Servo... current(%d, %d) -> target(%d, %d)", current_x, current_y, g_move_x, g_move_y);
-        }
-        tick_count++;
-
-        // --- INTERPOLACIÓN PROPORCIONAL EJE X (Pan) ---
-        int diff_x = g_move_x - current_x;
-        int abs_diff_x = abs(diff_x);
-        int step_x = 1; // Por defecto mueve despacio para ajustar
-
-        // Suavizamos el tirón: máximo salta 3 grados en vez de 5
-        if (abs_diff_x > 25) step_x = 3;
-        else if (abs_diff_x > 10) step_x = 2;
-
-        if (diff_x > 0) {
-            current_x += step_x;
-            if (current_x > g_move_x) current_x = g_move_x; // Evitar pasarse
-        } else if (diff_x < 0) {
-            current_x -= step_x;
-            if (current_x < g_move_x) current_x = g_move_x;
-        }
-
-        // --- INTERPOLACIÓN PROPORCIONAL EJE Y (Tilt) ---
-        int diff_y = g_move_y - current_y;
-        int abs_diff_y = abs(diff_y);
-        int step_y = 1;
-
-        if (abs_diff_y > 25) step_y = 3;
-        else if (abs_diff_y > 10) step_y = 2;
-
-        if (diff_y > 0) {
-            current_y += step_y;
-            if (current_y > g_move_y) current_y = g_move_y;
-        } else if (diff_y < 0) {
-            current_y -= step_y;
-            if (current_y < g_move_y) current_y = g_move_y;
-        }
-
-        set_pwm_duty(&ch_x, angle_to_wrap(current_x));
-        set_pwm_duty(&ch_y, angle_to_wrap(current_y));
+        // El bucle duerme infinitamente aquí hasta que llega un HTTP request
+        xSemaphoreTake(servo_move_sem, portMAX_DELAY);
         
-        // Relajamos el loop a 50ms para evitar picos de corriente (Brownout)
-        vTaskDelay(50 / portTICK_RATE_MS);
+        uint8_t target_x = g_move_x;
+        uint8_t target_y = g_move_y;
+
+        ESP_LOGI(TAG, "Request recibida. Moviendo servos a X:%d, Y:%d", target_x, target_y);
+        
+        set_pwm_duty(&ch_x, angle_to_wrap(target_x));
+        set_pwm_duty(&ch_y, angle_to_wrap(target_y));
+        
+        // Pequeño retardo para no colapsar la fuente de alimentación si llegan muchas peticiones juntas
+        vTaskDelay(20 / portTICK_RATE_MS);
     }
 }
 

@@ -3,8 +3,12 @@
 #define WIFI_ESP_MAXIMUM_RETRY  5
 #define WIFI_CONNECTED_BIT BIT0
 #define WIFI_FAIL_BIT      BIT1
+
 #define CONFIG_WIFI_SSID "MovistarBouchard"
 #define CONFIG_WIFI_PASSWORD "nestor64"
+
+// #define CONFIG_WIFI_SSID "Robotica"
+// #define CONFIG_WIFI_PASSWORD "robotica"
 
 static const char *TAG = "wifi_station";
 static uint8_t wifi_retry_num = 0;
@@ -80,6 +84,7 @@ void connect_to_wifi(void) {
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_STA) );
     ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &wifi_config) );
     ESP_ERROR_CHECK(esp_wifi_start());
+    ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE)); // <-- MUY IMPORTANTE para bajar la latencia de red
 
     ESP_LOGI(TAG, "wifi_init_sta finished.");
 

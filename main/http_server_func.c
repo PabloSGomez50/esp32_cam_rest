@@ -62,6 +62,9 @@ esp_err_t move_handler(httpd_req_t *req)
             g_move_x = (uint8_t)target_x;
             g_move_y = (uint8_t)target_y;
             ESP_LOGI(TAG, "Move to: x=%u y=%u", g_move_x, g_move_y);
+            if (servo_move_sem != NULL) {
+                xSemaphoreGive(servo_move_sem);
+            }
         }
     }   
     httpd_resp_sendstr(req, "OK");
@@ -88,6 +91,9 @@ esp_err_t relative_handler(httpd_req_t *req)
             g_move_x = (uint8_t)new_x;
             g_move_y = (uint8_t)new_y;
             ESP_LOGI(TAG, "Relative move: offset_x=%d offset_y=%d -> x=%u y=%u", offset_x, offset_y, g_move_x, g_move_y);
+            if (servo_move_sem != NULL) {
+                xSemaphoreGive(servo_move_sem);
+            }
         }
     }
     httpd_resp_sendstr(req, "OK");

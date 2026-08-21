@@ -6,8 +6,10 @@
 #include <nvs_flash.h>
 #include <esp_http_server.h>
 #include <esp_camera.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/semphr.h"
 
-
+extern SemaphoreHandle_t servo_move_sem;
 extern uint16_t g_time_value;
 extern uint8_t g_move_x, g_move_y;
 extern uint8_t g_rel_x, g_rel_y;
