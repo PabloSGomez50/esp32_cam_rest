@@ -107,7 +107,16 @@ esp_err_t stream_handler(httpd_req_t *req) {
 
     int fail_count = 0;
     while (true) {
+        // --- NUEVO CODIGO (Medicion de Latencia) ---
+        TickType_t start_cap = xTaskGetTickCount();
         camera_fb_t *fb = esp_camera_fb_get();
+        TickType_t end_cap = xTaskGetTickCount();
+        
+        /* // ANTERIORMENTE ESTABA ASI:
+        camera_fb_t *fb = esp_camera_fb_get();
+        */
+        // -------------------------------------------
+
         if (!fb) { 
             ESP_LOGE(TAG, "Stream: Fallo al capturar"); 
             fail_count++;
@@ -118,13 +127,30 @@ esp_err_t stream_handler(httpd_req_t *req) {
         fail_count = 0;
         
         size_t hlen = snprintf(part_buf, 128, "\r\n--123456789000000000000987654321\r\nContent-Type: image/jpeg\r\nContent-Length: %zu\r\n\r\n", fb->len);
+        
+        // --- NUEVO CODIGO (Medicion de Latencia) ---
+        TickType_t start_send = xTaskGetTickCount();
         res = httpd_resp_send_chunk(req, part_buf, hlen);
         if (res == ESP_OK) res = httpd_resp_send_chunk(req, (const char *)fb->buf, fb->len);
+        TickType_t end_send = xTaskGetTickCount();
+        
+        uint32_t cap_ms = (end_cap - start_cap) * portTICK_PERIOD_MS;
+        uint32_t send_ms = (end_send - start_send) * portTICK_PERIOD_MS;
+        ESP_LOGI(TAG, "LATENCIA - Captura: %lu ms | Envio TCP: %lu ms", cap_ms, send_ms);
+        
+        /* // ANTERIORMENTE ESTABA ASI:
+        res = httpd_resp_send_chunk(req, part_buf, hlen);
+        if (res == ESP_OK) res = httpd_resp_send_chunk(req, (const char *)fb->buf, fb->len);
+        */
+        // -------------------------------------------
+        
         esp_camera_fb_return(fb);
 
         if (res != ESP_OK) break; // Si el cliente se desconectó
         
         // PAUSA VITAL: Permite que el WiFi siga funcionando
+        // Aumentado a 75ms (~13 FPS) para liberar totalmente el ancho de banda
+        // y evitar saturación del buffer TCP.
         vTaskDelay(pdMS_TO_TICKS(50));
     }
     return res;

@@ -4,11 +4,17 @@
 #define WIFI_CONNECTED_BIT BIT0
 #define WIFI_FAIL_BIT      BIT1
 
-#define CONFIG_WIFI_SSID "MovistarBouchard"
-#define CONFIG_WIFI_PASSWORD "nestor64"
+// #define CONFIG_WIFI_SSID "MovistarBouchard"
+// #define CONFIG_WIFI_PASSWORD "nestor64"
+
+// #define CONFIG_WIFI_SSID "Filab"
+// #define CONFIG_WIFI_PASSWORD "feria2026"
 
 // #define CONFIG_WIFI_SSID "Robotica"
 // #define CONFIG_WIFI_PASSWORD "robotica"
+
+#define CONFIG_WIFI_SSID "MI 8 Lite"
+#define CONFIG_WIFI_PASSWORD "wifimaxi3"
 
 static const char *TAG = "wifi_station";
 static uint8_t wifi_retry_num = 0;
@@ -61,6 +67,7 @@ void connect_to_wifi(void) {
 
     wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
     ESP_ERROR_CHECK(esp_wifi_init(&cfg));
+    ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE)); // <-- CRITICO para no perder frames
 
     esp_event_handler_instance_t instance_any_id;
     esp_event_handler_instance_t instance_got_ip;

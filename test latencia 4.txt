@@ -1,0 +1,1030 @@
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 110.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 40.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 54.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 108.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 89.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 110.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 129.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+Raw coordinates: X=0.26995840668678284, Y=0.46693918108940125
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 97.2 ms
+Raw coordinates: X=0.3394818902015686, Y=0.417409747838974
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 112.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.5 ms
+Raw coordinates: X=0.3560386300086975, Y=0.41563886404037476
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 99.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+Raw coordinates: X=0.3606877028942108, Y=0.4163476526737213
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.7 ms
+Raw coordinates: X=0.39895713329315186, Y=0.44123291969299316
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 102.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 171.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.6 ms
+Raw coordinates: X=0.394979864358902, Y=0.4435563087463379
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 50.0 ms
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 147.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 108.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.3 ms
+Raw coordinates: X=0.3644021153450012, Y=0.4941760301589966
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=-58, Y=-87
+Sending relative deltas to servos -> Pan: -2, Tilt: -4
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 203.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 120.6 ms
+Raw coordinates: X=-58, Y=-87
+Sending relative deltas to servos -> Pan: -2, Tilt: -4
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 238.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 85.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.0 ms
+Raw coordinates: X=-64, Y=-87
+Sending relative deltas to servos -> Pan: -3, Tilt: -4
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 86.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.1 ms
+Raw coordinates: X=-96, Y=-82
+Sending relative deltas to servos -> Pan: -4, Tilt: -4
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=-96, Y=-82
+Sending relative deltas to servos -> Pan: -4, Tilt: -4
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.7 ms
+Raw coordinates: X=-109, Y=-77
+Sending relative deltas to servos -> Pan: -5, Tilt: -3
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 90.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 54.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 173.2 ms
+Raw coordinates: X=-103, Y=-44
+Sending relative deltas to servos -> Pan: -5, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 100.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 124.4 ms
+Raw coordinates: X=-39, Y=57
+Sending relative deltas to servos -> Pan: -1, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.6 ms
+Raw coordinates: X=6, Y=86
+Sending relative deltas to servos -> Pan: 0, Tilt: 4
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 98.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 85.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.8 ms
+Raw coordinates: X=32, Y=91
+Sending relative deltas to servos -> Pan: 1, Tilt: 4
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 89.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 127.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 26.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 101.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=115, Y=0
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 94.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 113.3 ms
+Raw coordinates: X=108, Y=0
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 89.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.4 ms
+Raw coordinates: X=108, Y=0
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 61.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.2 ms
+Raw coordinates: X=57, Y=0
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 64.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 96.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 85.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 123.3 ms
+Raw coordinates: X=38, Y=0
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 90.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 58.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 165.1 ms
+Raw coordinates: X=0.3039238154888153, Y=0.7146492004394531
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 92.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.1 ms
+Raw coordinates: X=-141, Y=-10
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.4 ms
+Raw coordinates: X=-148, Y=-10
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.5 ms
+Raw coordinates: X=-148, Y=-15
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.3 ms
+Raw coordinates: X=-148, Y=-10
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 114.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 17.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.9 ms
+Raw coordinates: X=-141, Y=81
+Sending relative deltas to servos -> Pan: -7, Tilt: 4
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 77.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 89.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 64.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.5 ms
+Raw coordinates: X=89, Y=-10
+Sending relative deltas to servos -> Pan: 4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 94.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 95.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.5 ms
+Raw coordinates: X=102, Y=-20
+Sending relative deltas to servos -> Pan: 5, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 109.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 123.1 ms
+Raw coordinates: X=179, Y=-48
+Sending relative deltas to servos -> Pan: 8, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 108.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 104.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 9.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 98.6 ms
+Raw coordinates: X=160, Y=-44
+Sending relative deltas to servos -> Pan: 8, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.5 ms
+Raw coordinates: X=121, Y=-34
+Sending relative deltas to servos -> Pan: 6, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 67.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.7 ms
+Raw coordinates: X=0.5604605078697205, Y=0.8087261915206909
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 61.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 48.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.2 ms
+Raw coordinates: X=0.2780158221721649, Y=0.8543339967727661
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 91.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 132.9 ms
+Raw coordinates: X=-186, Y=9
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 106.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 28.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 130.9 ms
+Raw coordinates: X=-192, Y=9
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 126.8 ms
+Raw coordinates: X=-192, Y=9
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 59.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 65.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 130.6 ms
+Raw coordinates: X=0.332999050617218, Y=0.7728112936019897
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 91.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=0.7121742963790894, Y=0.7723104953765869
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 107.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 22.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 91.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=128, Y=19
+Sending relative deltas to servos -> Pan: 6, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.8 ms
+Raw coordinates: X=134, Y=19
+Sending relative deltas to servos -> Pan: 6, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 113.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 94.7 ms
+Raw coordinates: X=134, Y=19
+Sending relative deltas to servos -> Pan: 6, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 22.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 88.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 48.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.0 ms
+Raw coordinates: X=128, Y=19
+Sending relative deltas to servos -> Pan: 6, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 79.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 112.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 14.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 67.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 77.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.7 ms
+Raw coordinates: X=0.22996243834495544, Y=0.7816070318222046
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 80.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.7 ms
+Raw coordinates: X=-154, Y=19
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+Raw coordinates: X=-160, Y=19
+Sending relative deltas to servos -> Pan: -8, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 60.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.5 ms
+Raw coordinates: X=-154, Y=19
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 64.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.3 ms
+Raw coordinates: X=-160, Y=19
+Sending relative deltas to servos -> Pan: -8, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.9 ms
+Raw coordinates: X=-128, Y=24
+Sending relative deltas to servos -> Pan: -6, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 102.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 28.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 66.0 ms
+Raw coordinates: X=-84, Y=24
+Sending relative deltas to servos -> Pan: -4, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 59.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 67.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 138.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+Raw coordinates: X=0.7687152028083801, Y=0.7758948802947998
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 16.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 92.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 98.4 ms
+Raw coordinates: X=211, Y=-10
+Sending relative deltas to servos -> Pan: 10, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 143.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 90.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.2 ms
+Raw coordinates: X=230, Y=-15
+Sending relative deltas to servos -> Pan: 11, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 115.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.9 ms
+Raw coordinates: X=224, Y=-10
+Sending relative deltas to servos -> Pan: 11, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 118.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 81.5 ms
+Raw coordinates: X=0.2327040731906891, Y=0.7036433219909668
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 135.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.3 ms
+Raw coordinates: X=-154, Y=-15
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 77.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.1 ms
+Raw coordinates: X=-148, Y=-20
+Sending relative deltas to servos -> Pan: -7, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.4 ms
+Raw coordinates: X=-128, Y=-53
+Sending relative deltas to servos -> Pan: -6, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 63.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.0 ms
+Raw coordinates: X=-116, Y=-63
+Sending relative deltas to servos -> Pan: -5, Tilt: -3
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 88.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 131.0 ms
+Raw coordinates: X=-64, Y=-72
+Sending relative deltas to servos -> Pan: -3, Tilt: -3
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 136.6 ms
+Raw coordinates: X=-20, Y=-34
+Sending relative deltas to servos -> Pan: -1, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 56.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 104.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.8 ms
+Raw coordinates: X=102, Y=-34
+Sending relative deltas to servos -> Pan: 5, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 83.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 101.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.0 ms
+Raw coordinates: X=211, Y=110
+Sending relative deltas to servos -> Pan: 10, Tilt: 5
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 91.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.3 ms
+Raw coordinates: X=0.7937255501747131, Y=0.8145435452461243
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.5 ms
+Raw coordinates: X=166, Y=48
+Sending relative deltas to servos -> Pan: 8, Tilt: 2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 176.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 148.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.3 ms
+Raw coordinates: X=0.7352367043495178, Y=0.7940175533294678
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 23.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.6 ms
+Raw coordinates: X=76, Y=9
+Sending relative deltas to servos -> Pan: 3, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.2 ms
+Raw coordinates: X=0.5709594488143921, Y=0.7101593613624573
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 153.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 118.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.4 ms
+Raw coordinates: X=51, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.0 ms
+Raw coordinates: X=51, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=51, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.4 ms
+Raw coordinates: X=51, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 122.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 12.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.5 ms
+Raw coordinates: X=51, Y=9
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 82.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.8 ms
+Raw coordinates: X=44, Y=9
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 104.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 84.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.5 ms
+Raw coordinates: X=-26, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 80.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 96.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.7 ms
+Raw coordinates: X=-32, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 122.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 17.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.6 ms
+Raw coordinates: X=-39, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.0 ms
+Raw coordinates: X=-39, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 92.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 27.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+Raw coordinates: X=-39, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 62.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.7 ms
+Raw coordinates: X=-26, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 57.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 94.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 86.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 50.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 101.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 54.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 90.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 56.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 81.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 81.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 79.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 81.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 80.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 1575.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 102.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 50.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 129.9 ms
+Raw coordinates: X=-20, Y=67
+Sending relative deltas to servos -> Pan: -1, Tilt: 3
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 115.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 84.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 19.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+Raw coordinates: X=-20, Y=72
+Sending relative deltas to servos -> Pan: -1, Tilt: 3
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.7 ms
+Raw coordinates: X=0.4727858901023865, Y=0.7827903628349304
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 81.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.1 ms
+Raw coordinates: X=0.4777441620826721, Y=0.730269730091095
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.8 ms
+Raw coordinates: X=0.4848403036594391, Y=0.7420811653137207
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 68.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.8 ms
+Raw coordinates: X=0.4948153793811798, Y=0.6912537217140198
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 79.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.9 ms
+Raw coordinates: X=0.5078664422035217, Y=0.7101331353187561
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.4 ms
+Raw coordinates: X=0.5069714188575745, Y=0.7126567959785461
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.9 ms
+Raw coordinates: X=0.5071659088134766, Y=0.7119868397712708
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 87.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=0.5065129399299622, Y=0.7125080823898315
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.7 ms
+Raw coordinates: X=0.5061776638031006, Y=0.7125047445297241
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 59.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.5 ms
+Raw coordinates: X=0.5063264966011047, Y=0.7132568359375
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 79.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+Raw coordinates: X=12, Y=57
+Sending relative deltas to servos -> Pan: 0, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.9 ms
+Raw coordinates: X=12, Y=33
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 107.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 57.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 98.1 ms
+Raw coordinates: X=6, Y=28
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=12, Y=24
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 93.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 124.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 139.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 105.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.3 ms
+Raw coordinates: X=-20, Y=-10
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 84.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 84.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+Raw coordinates: X=-39, Y=-5
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+Raw coordinates: X=-52, Y=0
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+Raw coordinates: X=-58, Y=0
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.6 ms
+Raw coordinates: X=-58, Y=4
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.4 ms
+Raw coordinates: X=-64, Y=4
+Sending relative deltas to servos -> Pan: -3, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+Raw coordinates: X=-58, Y=4
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.1 ms
+Raw coordinates: X=-45, Y=4
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 82.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 114.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.3 ms
+Raw coordinates: X=-32, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 67.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 93.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 101.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 136.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 93.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=25, Y=4
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 109.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 76.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.3 ms
+Raw coordinates: X=-20, Y=4
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=-32, Y=9
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=-45, Y=9
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.4 ms
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.0 ms
+Raw coordinates: X=-90, Y=4
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.2 ms
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 80.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.7 ms
+Raw coordinates: X=-96, Y=4
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.0 ms
+Raw coordinates: X=-109, Y=9
+Sending relative deltas to servos -> Pan: -5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 64.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.1 ms
+Raw coordinates: X=-103, Y=9
+Sending relative deltas to servos -> Pan: -5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 65.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.4 ms
+Raw coordinates: X=-90, Y=14
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 110.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 24.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 68.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=-84, Y=14
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 81.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 111.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 21.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 123.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=32, Y=4
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 99.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 103.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.8 ms
+Raw coordinates: X=57, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 117.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=76, Y=9
+Sending relative deltas to servos -> Pan: 3, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 196.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.0 ms
+Raw coordinates: X=76, Y=9
+Sending relative deltas to servos -> Pan: 3, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 191.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.5 ms
+Raw coordinates: X=83, Y=14
+Sending relative deltas to servos -> Pan: 4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 81.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 98.7 ms
+Raw coordinates: X=70, Y=9
+Sending relative deltas to servos -> Pan: 3, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 63.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 67.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.1 ms
+Raw coordinates: X=51, Y=9
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 68.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 56.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 129.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+Raw coordinates: X=-20, Y=28
+Sending relative deltas to servos -> Pan: -1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 77.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 82.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 133.7 ms
+Raw coordinates: X=-45, Y=28
+Sending relative deltas to servos -> Pan: -2, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 89.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 129.3 ms
+Raw coordinates: X=-84, Y=28
+Sending relative deltas to servos -> Pan: -4, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 73.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 57.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.6 ms
+Raw coordinates: X=-96, Y=33
+Sending relative deltas to servos -> Pan: -4, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+Raw coordinates: X=-84, Y=14
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.6 ms
+Raw coordinates: X=0.41384607553482056, Y=0.6662545204162598
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 88.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 92.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 85.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 64.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 77.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 96.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 94.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 54.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 53.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 195.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 51.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 98.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 52.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 53.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 53.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 122.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 54.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 22.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 87.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.4 ms
+Raw coordinates: X=0.33597490191459656, Y=0.7440853714942932
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.1 ms
+Raw coordinates: X=0.36349907517433167, Y=0.7218701839447021
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.2 ms
+Raw coordinates: X=0.4135226309299469, Y=0.6952264308929443
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 109.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.6 ms
+Raw coordinates: X=0.44791489839553833, Y=0.7055462002754211
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.1 ms
+Raw coordinates: X=0.3934102952480316, Y=0.72303706407547
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 102.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 83.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 54.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 94.2 ms
+Raw coordinates: X=0.37332025170326233, Y=0.7469135522842407
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 88.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.7 ms
+Raw coordinates: X=0.3340531587600708, Y=0.7843739986419678
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 93.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.6 ms
+Raw coordinates: X=0.32189038395881653, Y=0.7842954993247986
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=0.3336828052997589, Y=0.7695497274398804
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 214.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 50.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 200.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 104.0 ms
+Raw coordinates: X=0.3367607295513153, Y=0.7755701541900635
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.2 ms
+Raw coordinates: X=0.36943116784095764, Y=0.8083150386810303
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 117.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 61.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 116.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 86.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 60.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 51.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 48.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 82.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 81.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 49.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 84.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 50.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 62.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 48.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 181.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 75.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 69.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 55.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 79.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 78.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 68.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 81.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 54.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 191.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 124.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 15.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 67.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 95.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 66.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 71.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 70.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 72.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 59.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode OpenCV: 74.9 ms

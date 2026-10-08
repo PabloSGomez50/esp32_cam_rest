@@ -96,7 +96,7 @@ void init_camera(void)
         .frame_size = FRAMESIZE_VGA, // 640x480
         // .frame_size = FRAMESIZE_SVGA,
 
-        .jpeg_quality = 12, // Menor número = Mejor calidad y menos bloques (10-63)
+        .jpeg_quality = 14, // Un poco más de compresión para agilizar la red (10-63)
         .fb_count = 2,      // 2 buffers para evitar cuellos de botella
         // .grab_mode = CAMERA_GRAB_WHEN_EMPTY,
         .grab_mode = CAMERA_GRAB_LATEST // Obliga a entregar el cuadro más reciente (baja la latencia)
@@ -177,7 +177,7 @@ void app_main(void)
         set_pwm_duty(&ch_x, angle_to_wrap(target_x));
         set_pwm_duty(&ch_y, angle_to_wrap(target_y));
         
-        // Pequeño retardo para no colapsar la fuente de alimentación si llegan muchas peticiones juntas
+        // Pequeño retardo para no colapsar la fuente de alimentación
         vTaskDelay(20 / portTICK_RATE_MS);
     }
 }

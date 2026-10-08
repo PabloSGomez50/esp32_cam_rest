@@ -1,0 +1,2050 @@
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 82.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=108, Y=-29
+Sending relative deltas to servos -> Pan: 5, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 124.2 ms
+Raw coordinates: X=128, Y=-29
+Sending relative deltas to servos -> Pan: 6, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 104.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 77.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.8 ms
+Raw coordinates: X=134, Y=-34
+Sending relative deltas to servos -> Pan: 6, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 104.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+Raw coordinates: X=134, Y=-20
+Sending relative deltas to servos -> Pan: 6, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.4 ms
+Raw coordinates: X=102, Y=-5
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+Raw coordinates: X=57, Y=4
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 77.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 98.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.1 ms
+Raw coordinates: X=-26, Y=19
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 134.7 ms
+Raw coordinates: X=-154, Y=9
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 62.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 82.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.2 ms
+Raw coordinates: X=0.08175944536924362, Y=0.7667995095252991
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 49.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 104.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.1 ms
+Raw coordinates: X=-186, Y=9
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=-180, Y=4
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 103.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.8 ms
+Raw coordinates: X=-180, Y=0
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 90.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 81.9 ms
+Raw coordinates: X=-180, Y=4
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 9.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.2 ms
+Raw coordinates: X=0.39343640208244324, Y=0.6806663274765015
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 103.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.6 ms
+Raw coordinates: X=0.5209161639213562, Y=0.6591181755065918
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 77.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.7 ms
+Raw coordinates: X=0.9171186089515686, Y=0.6668351292610168
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 95.7 ms
+Raw coordinates: X=0.9983955025672913, Y=0.6720389127731323
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.2 ms
+Raw coordinates: X=1.0179201364517212, Y=0.6677152514457703
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 90.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 70.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=1.0169758796691895, Y=0.6781161427497864
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.6 ms
+Raw coordinates: X=1.0133373737335205, Y=0.6793266534805298
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 112.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=1.000701665878296, Y=0.6815676689147949
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 69.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 103.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.6 ms
+Raw coordinates: X=0.9237736463546753, Y=0.7229700684547424
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.9 ms
+Raw coordinates: X=0.824785053730011, Y=0.7645686268806458
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=0.7459425926208496, Y=0.7737525105476379
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 118.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 69.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 126.3 ms
+Raw coordinates: X=0.7349244952201843, Y=0.7848420739173889
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 85.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+Raw coordinates: X=179, Y=43
+Sending relative deltas to servos -> Pan: 8, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 97.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.1 ms
+Raw coordinates: X=172, Y=38
+Sending relative deltas to servos -> Pan: 8, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+Raw coordinates: X=166, Y=38
+Sending relative deltas to servos -> Pan: 8, Tilt: 1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 60.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.9 ms
+Raw coordinates: X=153, Y=38
+Sending relative deltas to servos -> Pan: 7, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 92.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 152.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.2 ms
+Raw coordinates: X=147, Y=33
+Sending relative deltas to servos -> Pan: 7, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=153, Y=38
+Sending relative deltas to servos -> Pan: 7, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 97.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.7 ms
+Raw coordinates: X=134, Y=33
+Sending relative deltas to servos -> Pan: 6, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 93.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.3 ms
+Raw coordinates: X=-135, Y=-5
+Sending relative deltas to servos -> Pan: -6, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 88.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.7 ms
+Raw coordinates: X=0.19172677397727966, Y=0.6934125423431396
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.1 ms
+Raw coordinates: X=0.11447790265083313, Y=0.6548356413841248
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 113.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 168.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 90.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 95.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 72.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 109.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 98.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 84.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 108.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 52.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 129.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.1 ms
+Raw coordinates: X=-237, Y=28
+Sending relative deltas to servos -> Pan: -11, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 126.6 ms
+Raw coordinates: X=0.18401522934436798, Y=0.6664404273033142
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.7 ms
+Raw coordinates: X=-148, Y=-10
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=0.1871008723974228, Y=0.6805804967880249
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=0.18842655420303345, Y=0.6735724210739136
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 213.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.1 ms
+Raw coordinates: X=-148, Y=-15
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 68.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.4 ms
+Raw coordinates: X=-148, Y=-29
+Sending relative deltas to servos -> Pan: -7, Tilt: -1
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.0 ms
+Raw coordinates: X=-148, Y=-29
+Sending relative deltas to servos -> Pan: -7, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.1 ms
+Raw coordinates: X=-148, Y=-29
+Sending relative deltas to servos -> Pan: -7, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.4 ms
+Raw coordinates: X=-148, Y=-15
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=0.19323550164699554, Y=0.6664495468139648
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 84.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.8 ms
+Raw coordinates: X=0.19904884696006775, Y=0.6693013310432434
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.4 ms
+Raw coordinates: X=0.19405518472194672, Y=0.6670209169387817
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 84.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=0.1911354660987854, Y=0.6699567437171936
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.6 ms
+Raw coordinates: X=-148, Y=-15
+Sending relative deltas to servos -> Pan: -7, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 51.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 123.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 69.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 99.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 76.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 83.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 49.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 118.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.7 ms
+Raw coordinates: X=0.7667003870010376, Y=0.5496976375579834
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 77.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 85.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.9 ms
+Raw coordinates: X=0.6905950307846069, Y=0.5734462738037109
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=0.6209747195243835, Y=0.5809374451637268
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 48.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 95.1 ms
+Raw coordinates: X=0.557243824005127, Y=0.5771389007568359
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.5 ms
+Raw coordinates: X=0.4104858338832855, Y=0.5366931557655334
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 79.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+Raw coordinates: X=0.3556904196739197, Y=0.53022301197052
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 68.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 40.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.9 ms
+Raw coordinates: X=0.34500250220298767, Y=0.5384625196456909
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.3 ms
+Raw coordinates: X=0.3462839424610138, Y=0.5469175577163696
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=0.3925666809082031, Y=0.5734643340110779
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.9 ms
+Raw coordinates: X=-39, Y=-58
+Sending relative deltas to servos -> Pan: -1, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.4 ms
+Raw coordinates: X=-7, Y=-53
+Sending relative deltas to servos -> Pan: 0, Tilt: -2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 87.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 58.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.5 ms
+Raw coordinates: X=-13, Y=-48
+Sending relative deltas to servos -> Pan: 0, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.1 ms
+Raw coordinates: X=0, Y=-29
+Sending relative deltas to servos -> Pan: 0, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 95.2 ms
+Raw coordinates: X=6, Y=-24
+Sending relative deltas to servos -> Pan: 0, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 99.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 120.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 119.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 110.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 82.9 ms
+Raw coordinates: X=25, Y=24
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 63.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+Raw coordinates: X=32, Y=28
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.6 ms
+Raw coordinates: X=38, Y=48
+Sending relative deltas to servos -> Pan: 1, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 91.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 97.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.9 ms
+Raw coordinates: X=38, Y=52
+Sending relative deltas to servos -> Pan: 1, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.6 ms
+Raw coordinates: X=44, Y=52
+Sending relative deltas to servos -> Pan: 2, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 89.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=38, Y=33
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.3 ms
+Raw coordinates: X=32, Y=19
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 123.5 ms
+Raw coordinates: X=25, Y=-15
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+Raw coordinates: X=25, Y=-20
+Sending relative deltas to servos -> Pan: 1, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 94.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 124.5 ms
+Raw coordinates: X=25, Y=-24
+Sending relative deltas to servos -> Pan: 1, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 62.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.2 ms
+Raw coordinates: X=19, Y=-20
+Sending relative deltas to servos -> Pan: 0, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.2 ms
+Raw coordinates: X=25, Y=-10
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 77.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 95.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.8 ms
+Raw coordinates: X=12, Y=24
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 150.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+Raw coordinates: X=12, Y=28
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 46.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 63.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.2 ms
+Raw coordinates: X=19, Y=28
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 59.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+Raw coordinates: X=25, Y=33
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=38, Y=38
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 99.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 96.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.5 ms
+Raw coordinates: X=44, Y=14
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.8 ms
+Raw coordinates: X=57, Y=14
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 87.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 1.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.7 ms
+Raw coordinates: X=57, Y=9
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.9 ms
+Raw coordinates: X=51, Y=-5
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.9 ms
+Raw coordinates: X=51, Y=-5
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.1 ms
+Raw coordinates: X=44, Y=0
+Sending relative deltas to servos -> Pan: 2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 75.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 102.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.7 ms
+Raw coordinates: X=32, Y=4
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 21.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 59.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 77.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.7 ms
+Raw coordinates: X=-20, Y=14
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 65.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=-32, Y=14
+Sending relative deltas to servos -> Pan: -1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.9 ms
+Raw coordinates: X=-45, Y=14
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 42.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.4 ms
+Raw coordinates: X=-58, Y=19
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 91.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+Raw coordinates: X=-58, Y=14
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 84.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 123.9 ms
+Raw coordinates: X=-52, Y=19
+Sending relative deltas to servos -> Pan: -2, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 91.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.9 ms
+Raw coordinates: X=-20, Y=28
+Sending relative deltas to servos -> Pan: -1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.7 ms
+Raw coordinates: X=-13, Y=33
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 96.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 177.0 ms
+Raw coordinates: X=-7, Y=38
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 156.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.9 ms
+Raw coordinates: X=0, Y=43
+Sending relative deltas to servos -> Pan: 0, Tilt: 2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.4 ms
+Raw coordinates: X=12, Y=43
+Sending relative deltas to servos -> Pan: 0, Tilt: 2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 73.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.8 ms
+Raw coordinates: X=32, Y=28
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 41.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.3 ms
+Raw coordinates: X=32, Y=24
+Sending relative deltas to servos -> Pan: 1, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.4 ms
+Raw coordinates: X=38, Y=9
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=38, Y=-5
+Sending relative deltas to servos -> Pan: 1, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 47.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=44, Y=-24
+Sending relative deltas to servos -> Pan: 2, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 71.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 46.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.7 ms
+Raw coordinates: X=51, Y=-44
+Sending relative deltas to servos -> Pan: 2, Tilt: -2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 88.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.0 ms
+Raw coordinates: X=51, Y=-44
+Sending relative deltas to servos -> Pan: 2, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 49.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 66.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.4 ms
+Raw coordinates: X=44, Y=-44
+Sending relative deltas to servos -> Pan: 2, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 5.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=38, Y=-39
+Sending relative deltas to servos -> Pan: 1, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 82.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.5 ms
+Raw coordinates: X=12, Y=-29
+Sending relative deltas to servos -> Pan: 0, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 58.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 87.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 126.1 ms
+Raw coordinates: X=-13, Y=28
+Sending relative deltas to servos -> Pan: 0, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.3 ms
+Raw coordinates: X=-39, Y=48
+Sending relative deltas to servos -> Pan: -1, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.7 ms
+Raw coordinates: X=-45, Y=52
+Sending relative deltas to servos -> Pan: -2, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=-39, Y=67
+Sending relative deltas to servos -> Pan: -1, Tilt: 3
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 55.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+Raw coordinates: X=-32, Y=86
+Sending relative deltas to servos -> Pan: -1, Tilt: 4
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.2 ms
+Raw coordinates: X=-7, Y=52
+Sending relative deltas to servos -> Pan: 0, Tilt: 2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=64, Y=-15
+Sending relative deltas to servos -> Pan: 3, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 129.6 ms
+Raw coordinates: X=96, Y=-68
+Sending relative deltas to servos -> Pan: 4, Tilt: -3
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 8.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 66.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 129.6 ms
+Raw coordinates: X=128, Y=-116
+Sending relative deltas to servos -> Pan: 6, Tilt: -5
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 40.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 90.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.4 ms
+Raw coordinates: X=108, Y=-92
+Sending relative deltas to servos -> Pan: 5, Tilt: -4
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 60.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.8 ms
+Raw coordinates: X=89, Y=-77
+Sending relative deltas to servos -> Pan: 4, Tilt: -3
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 60.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 49.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.3 ms
+Raw coordinates: X=0.242855966091156, Y=0.8119425177574158
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 88.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 9.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 40.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 39.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 106.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 40.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 78.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.1 ms
+Raw coordinates: X=0.13566680252552032, Y=0.8403964638710022
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.4 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.4 ms
+Raw coordinates: X=0.159984290599823, Y=0.7536099553108215
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 80.8 ms
+Raw coordinates: X=0.23629552125930786, Y=0.7152336239814758
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 48.8 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 124.6 ms
+Raw coordinates: X=0.3280334174633026, Y=0.6219919919967651
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 79.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.2 ms
+Raw coordinates: X=0.35028091073036194, Y=0.6022942066192627
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 90.1 ms
+Raw coordinates: X=0.3482942581176758, Y=0.6050273776054382
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 49.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+Raw coordinates: X=0.3409063518047333, Y=0.6225042939186096
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.5 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 78.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 123.8 ms
+Raw coordinates: X=0.3457058370113373, Y=0.6249522566795349
+Sending relative deltas to servos -> Pan: 0, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 79.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 97.9 ms
+Raw coordinates: X=-52, Y=-44
+Sending relative deltas to servos -> Pan: -2, Tilt: -2
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 76.1 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.7 ms
+Raw coordinates: X=-58, Y=-48
+Sending relative deltas to servos -> Pan: -2, Tilt: -2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 83.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.6 ms
+Raw coordinates: X=-71, Y=-34
+Sending relative deltas to servos -> Pan: -3, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 70.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 125.3 ms
+Raw coordinates: X=-90, Y=-20
+Sending relative deltas to servos -> Pan: -4, Tilt: -1
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.9 ms
+Raw coordinates: X=-96, Y=9
+Sending relative deltas to servos -> Pan: -4, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 75.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 11.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 127.7 ms
+Raw coordinates: X=-84, Y=43
+Sending relative deltas to servos -> Pan: -4, Tilt: 2
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 84.4 ms
+Raw coordinates: X=-64, Y=62
+Sending relative deltas to servos -> Pan: -3, Tilt: 3
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 50.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=-32, Y=67
+Sending relative deltas to servos -> Pan: -1, Tilt: 3
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 126.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=12, Y=72
+Sending relative deltas to servos -> Pan: 0, Tilt: 3
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 79.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 95.6 ms
+Raw coordinates: X=51, Y=38
+Sending relative deltas to servos -> Pan: 2, Tilt: 1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 64.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.2 ms
+Raw coordinates: X=102, Y=4
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 75.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 83.9 ms
+Raw coordinates: X=115, Y=4
+Sending relative deltas to servos -> Pan: 5, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.6 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.8 ms
+Raw coordinates: X=121, Y=4
+Sending relative deltas to servos -> Pan: 6, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.2 ms
+Raw coordinates: X=121, Y=-29
+Sending relative deltas to servos -> Pan: 6, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 74.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 91.9 ms
+Raw coordinates: X=115, Y=-34
+Sending relative deltas to servos -> Pan: 5, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 57.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.0 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 99.6 ms
+Raw coordinates: X=-20, Y=-24
+Sending relative deltas to servos -> Pan: -1, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 89.2 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 86.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.1 ms
+Raw coordinates: X=-77, Y=-29
+Sending relative deltas to servos -> Pan: -3, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 69.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 128.2 ms
+Raw coordinates: X=-160, Y=-15
+Sending relative deltas to servos -> Pan: -8, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 63.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 86.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.8 ms
+Raw coordinates: X=-192, Y=-20
+Sending relative deltas to servos -> Pan: -9, Tilt: -1
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 87.0 ms
+Raw coordinates: X=-192, Y=-5
+Sending relative deltas to servos -> Pan: -9, Tilt: 0
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 72.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 71.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 92.8 ms
+Raw coordinates: X=-160, Y=9
+Sending relative deltas to servos -> Pan: -8, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.9 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 76.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 85.9 ms
+Raw coordinates: X=-128, Y=14
+Sending relative deltas to servos -> Pan: -6, Tilt: 0
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 55.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.3 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 80.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 89.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 51.7 ms
+[ServoTrackingCom] LATENCIA - Envio Comando HTTP al ESP32: 81.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 58.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 106.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 70.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 56.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 142.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 97.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 107.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 48.1 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 64.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 106.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 68.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 62.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 88.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 41.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 179.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 48.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.7 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 37.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 61.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 99.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 50.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 43.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 105.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 101.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 42.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 73.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 63.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 60.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 67.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 46.9 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.7 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 66.8 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 53.2 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.6 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 52.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 52.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 48.3 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 74.5 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.3 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 47.0 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 104.4 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 65.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.0 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 45.9 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 53.6 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 54.8 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 59.1 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 44.5 ms
+[Cam_esp32] LATENCIA - Recepcion + Decode urllib: 104.2 ms
+[HandTrackingCv] LATENCIA - Inferencia IA Mediapipe: 49.3 ms
+
+
+I (866724) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (866834) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (866894) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (867014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (867134) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (867244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (867314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (867384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (867444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (867544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (867654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (867714) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (867784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (867954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (868034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (868144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (868264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (868374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (868444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (868534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (868594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (868654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (868754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (868814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (868884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (868984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (869064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (869184) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (869264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+W (869314) httpd_txrx: httpd_sock_err: error in send : 104
+I (869314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 0 ms
+W (869314) httpd_uri: httpd_uri: uri handler execution failed
+cam_hal: NO-SOI - JPEG start marker missing - 100 additional misses
+cam_hal: NO-SOI - JPEG start marker missing - 100 additional misses
+I (1228854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1228924) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1229004) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1229064) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1229074) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1229204) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229204) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229334) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 140 ms
+I (1229414) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1229444) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229454) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1229534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1229564) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229574) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1229694) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229694) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229714) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1229784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1229834) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229844) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1229864) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1229944) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1229944) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1229954) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231064) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231074) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231184) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231194) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231374) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231384) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 1470 ms
+I (1231514) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231524) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1231604) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1231624) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231634) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1231774) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1231774) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=144 y=77
+I (1231784) Esp32cam:Main: Request recibida. Moviendo servos a X:144, Y:77
+I (1231854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1231894) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=138 y=77
+I (1231904) Esp32cam:Main: Request recibida. Moviendo servos a X:138, Y:77
+I (1231914) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1231984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1232044) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=132 y=77
+I (1232044) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:77
+I (1232064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1232144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1232174) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=126 y=77
+I (1232174) Esp32cam:Main: Request recibida. Moviendo servos a X:126, Y:77
+I (1232204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1232284) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=120 y=77
+I (1232284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1232284) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:77
+I (1232384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1232434) Esp32cam:Server: Relative move: offset_x=-3 offset_y=0 -> x=117 y=77
+I (1232444) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:77
+I (1232454) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1232524) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1232594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1232684) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1232684) Esp32cam:Server: Relative move: offset_x=7 offset_y=0 -> x=124 y=77
+I (1232694) Esp32cam:Main: Request recibida. Moviendo servos a X:124, Y:77
+I (1232764) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1232814) Esp32cam:Server: Relative move: offset_x=8 offset_y=0 -> x=132 y=77
+I (1232814) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:77
+I (1232834) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1232894) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1232954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1232964) Esp32cam:Server: Relative move: offset_x=10 offset_y=0 -> x=142 y=77
+I (1232964) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:77
+I (1233054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1233114) Esp32cam:Server: Relative move: offset_x=11 offset_y=0 -> x=153 y=77
+I (1233114) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:77
+I (1233114) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1233194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1233264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1233264) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=154 y=77
+I (1233264) Esp32cam:Main: Request recibida. Moviendo servos a X:154, Y:77
+I (1233324) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1233404) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1233424) Esp32cam:Server: Relative move: offset_x=-3 offset_y=0 -> x=151 y=77
+I (1233424) Esp32cam:Main: Request recibida. Moviendo servos a X:151, Y:77
+I (1233474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1233534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1233604) Esp32cam:Server: Relative move: offset_x=-11 offset_y=0 -> x=140 y=77
+I (1233614) Esp32cam:Main: Request recibida. Moviendo servos a X:140, Y:77
+I (1233614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1233674) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1233744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1233814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1233884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1233924) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=131 y=77
+I (1233934) Esp32cam:Main: Request recibida. Moviendo servos a X:131, Y:77
+I (1233954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234044) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=125 y=77
+I (1234054) Esp32cam:Main: Request recibida. Moviendo servos a X:125, Y:77
+I (1234094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234174) Esp32cam:Server: Relative move: offset_x=-5 offset_y=0 -> x=120 y=77
+I (1234184) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:77
+I (1234234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234294) Esp32cam:Server: Relative move: offset_x=-4 offset_y=0 -> x=116 y=77
+I (1234304) Esp32cam:Main: Request recibida. Moviendo servos a X:116, Y:77
+I (1234314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1234374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1234424) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=114 y=77
+I (1234424) Esp32cam:Main: Request recibida. Moviendo servos a X:114, Y:77
+I (1234444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1234524) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1234584) Esp32cam:Server: Relative move: offset_x=7 offset_y=0 -> x=121 y=77
+I (1234584) Esp32cam:Main: Request recibida. Moviendo servos a X:121, Y:77
+I (1234594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1234654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1234744) Esp32cam:Server: Relative move: offset_x=9 offset_y=0 -> x=130 y=77
+I (1234744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1234744) Esp32cam:Main: Request recibida. Moviendo servos a X:130, Y:77
+I (1234834) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1234874) Esp32cam:Server: Relative move: offset_x=12 offset_y=0 -> x=142 y=77
+I (1234884) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:77
+I (1234894) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1234954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1235014) Esp32cam:Server: Relative move: offset_x=11 offset_y=0 -> x=153 y=77
+I (1235014) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:77
+I (1235034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1235094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1235144) Esp32cam:Server: Relative move: offset_x=10 offset_y=0 -> x=163 y=77
+I (1235144) Esp32cam:Main: Request recibida. Moviendo servos a X:163, Y:77
+I (1235154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1235244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1235284) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=162 y=77
+I (1235284) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1235304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1235364) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1235474) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1235474) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1235484) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1235554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1235684) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1235764) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1235984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 170 ms
+I (1236064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1236194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1236274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1236394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1236474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1236604) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1236684) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1236754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1236884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1236984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1237014) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237014) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1237154) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237154) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237294) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237294) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237424) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237424) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237574) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237584) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1237664) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1237704) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237704) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237724) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1237814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1237824) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237834) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1237974) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=162 y=77
+I (1237974) Esp32cam:Main: Request recibida. Moviendo servos a X:162, Y:77
+I (1237974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238084) Esp32cam:Server: Relative move: offset_x=-2 offset_y=-3 -> x=160 y=74
+I (1238094) Esp32cam:Main: Request recibida. Moviendo servos a X:160, Y:74
+I (1238124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238214) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1238224) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-4 -> x=157 y=70
+I (1238224) Esp32cam:Main: Request recibida. Moviendo servos a X:157, Y:70
+I (1238284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238354) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-4 -> x=154 y=66
+I (1238354) Esp32cam:Main: Request recibida. Moviendo servos a X:154, Y:66
+I (1238354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238434) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238474) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-4 -> x=151 y=62
+I (1238484) Esp32cam:Main: Request recibida. Moviendo servos a X:151, Y:62
+I (1238494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1238554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1238584) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-3 -> x=148 y=59
+I (1238594) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:59
+I (1238624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238694) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1238694) Esp32cam:Server: Relative move: offset_x=-1 offset_y=-1 -> x=147 y=58
+I (1238704) Esp32cam:Main: Request recibida. Moviendo servos a X:147, Y:58
+I (1238764) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1238844) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=146 y=59
+I (1238844) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1238844) Esp32cam:Main: Request recibida. Moviendo servos a X:146, Y:59
+I (1238904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1238964) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=146 y=60
+I (1238964) Esp32cam:Main: Request recibida. Moviendo servos a X:146, Y:60
+I (1238964) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1239054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1239114) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1239174) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1239374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 150 ms
+I (1239564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 140 ms
+I (1239624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1239754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1239844) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1239904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1239974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1240054) Esp32cam:Server: Relative move: offset_x=2 offset_y=1 -> x=148 y=61
+I (1240064) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:61
+I (1240124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240334) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240364) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=148 y=62
+I (1240364) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:62
+I (1240404) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240484) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=148 y=63
+I (1240484) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:63
+I (1240564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1240604) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=148 y=64
+I (1240614) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:64
+I (1240634) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240694) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1240734) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=147 y=65
+I (1240734) Esp32cam:Main: Request recibida. Moviendo servos a X:147, Y:65
+I (1240784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1240854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1240854) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=146 y=66
+I (1240864) Esp32cam:Main: Request recibida. Moviendo servos a X:146, Y:66
+I (1240924) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1241014) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=145 y=66
+I (1241024) Esp32cam:Main: Request recibida. Moviendo servos a X:145, Y:66
+I (1241074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 100 ms
+I (1241154) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=143 y=66
+I (1241154) Esp32cam:Main: Request recibida. Moviendo servos a X:143, Y:66
+I (1241154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1241234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1241284) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=141 y=66
+I (1241294) Esp32cam:Main: Request recibida. Moviendo servos a X:141, Y:66
+I (1241304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1241384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1241424) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=139 y=66
+I (1241424) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:66
+I (1241444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1241504) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1241564) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=137 y=66
+I (1241564) Esp32cam:Main: Request recibida. Moviendo servos a X:137, Y:66
+I (1241564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1241644) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1241704) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=136 y=66
+I (1241704) Esp32cam:Main: Request recibida. Moviendo servos a X:136, Y:66
+I (1241704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1241794) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1241824) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=135 y=66
+I (1241824) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:66
+I (1241904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1241974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1242104) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1242274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242344) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1242514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242524) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=135 y=67
+I (1242534) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:67
+I (1242614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1242654) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=134 y=68
+I (1242664) Esp32cam:Main: Request recibida. Moviendo servos a X:134, Y:68
+I (1242694) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1242764) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242774) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=133 y=69
+I (1242784) Esp32cam:Main: Request recibida. Moviendo servos a X:133, Y:69
+I (1242844) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1242914) Esp32cam:Server: Relative move: offset_x=-2 offset_y=1 -> x=131 y=70
+I (1242924) Esp32cam:Main: Request recibida. Moviendo servos a X:131, Y:70
+I (1242924) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1242984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1243024) Esp32cam:Server: Relative move: offset_x=-2 offset_y=1 -> x=129 y=71
+I (1243034) Esp32cam:Main: Request recibida. Moviendo servos a X:129, Y:71
+I (1243054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243144) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=128 y=72
+I (1243154) Esp32cam:Main: Request recibida. Moviendo servos a X:128, Y:72
+I (1243204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1243264) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=127 y=73
+I (1243274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243274) Esp32cam:Main: Request recibida. Moviendo servos a X:127, Y:73
+I (1243344) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243404) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1243464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1243544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1243574) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=128 y=73
+I (1243584) Esp32cam:Main: Request recibida. Moviendo servos a X:128, Y:73
+I (1243614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243684) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243694) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=129 y=73
+I (1243704) Esp32cam:Main: Request recibida. Moviendo servos a X:129, Y:73
+I (1243754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243824) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=131 y=73
+I (1243824) Esp32cam:Main: Request recibida. Moviendo servos a X:131, Y:73
+I (1243824) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1243944) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=132 y=73
+I (1243954) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:73
+I (1244004) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1244084) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1244084) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=133 y=73
+I (1244084) Esp32cam:Main: Request recibida. Moviendo servos a X:133, Y:73
+I (1244154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1244224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1244224) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=134 y=73
+I (1244224) Esp32cam:Main: Request recibida. Moviendo servos a X:134, Y:73
+I (1244284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1244364) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1244364) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=134 y=74
+I (1244364) Esp32cam:Main: Request recibida. Moviendo servos a X:134, Y:74
+I (1244454) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1244494) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=133 y=75
+I (1244494) Esp32cam:Main: Request recibida. Moviendo servos a X:133, Y:75
+I (1244514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1244584) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1244624) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=132 y=76
+I (1244624) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:76
+I (1244664) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1244734) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1244734) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=131 y=76
+I (1244734) Esp32cam:Main: Request recibida. Moviendo servos a X:131, Y:76
+I (1244824) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1244904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1244984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1245074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1245144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245154) Esp32cam:Server: Relative move: offset_x=1 offset_y=-1 -> x=132 y=75
+I (1245164) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:75
+I (1245214) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245294) Esp32cam:Server: Relative move: offset_x=2 offset_y=-1 -> x=134 y=74
+I (1245294) Esp32cam:Main: Request recibida. Moviendo servos a X:134, Y:74
+I (1245354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245404) Esp32cam:Server: Relative move: offset_x=2 offset_y=-1 -> x=136 y=73
+I (1245414) Esp32cam:Main: Request recibida. Moviendo servos a X:136, Y:73
+I (1245424) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245554) Esp32cam:Server: Relative move: offset_x=2 offset_y=-2 -> x=138 y=71
+I (1245554) Esp32cam:Main: Request recibida. Moviendo servos a X:138, Y:71
+I (1245564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1245694) Esp32cam:Server: Relative move: offset_x=2 offset_y=-1 -> x=140 y=70
+I (1245694) Esp32cam:Main: Request recibida. Moviendo servos a X:140, Y:70
+I (1245704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1245794) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1245824) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=141 y=70
+I (1245824) Esp32cam:Main: Request recibida. Moviendo servos a X:141, Y:70
+I (1245854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1245954) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=142 y=70
+I (1245954) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:70
+I (1245964) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1246024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1246124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1246204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1246234) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=142 y=71
+I (1246234) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:71
+I (1246304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1246364) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1246384) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=141 y=72
+I (1246394) Esp32cam:Main: Request recibida. Moviendo servos a X:141, Y:72
+I (1246424) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1246504) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1246544) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=140 y=73
+I (1246554) Esp32cam:Main: Request recibida. Moviendo servos a X:140, Y:73
+I (1246564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1246634) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1246674) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=139 y=73
+I (1246674) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:73
+I (1246714) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1246784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1246854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1246924) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1247024) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=140 y=73
+I (1247024) Esp32cam:Main: Request recibida. Moviendo servos a X:140, Y:73
+I (1247094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247154) Esp32cam:Server: Relative move: offset_x=3 offset_y=-1 -> x=143 y=72
+I (1247164) Esp32cam:Main: Request recibida. Moviendo servos a X:143, Y:72
+I (1247164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247284) Esp32cam:Server: Relative move: offset_x=5 offset_y=-1 -> x=148 y=71
+I (1247284) Esp32cam:Main: Request recibida. Moviendo servos a X:148, Y:71
+I (1247304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1247454) Esp32cam:Server: Relative move: offset_x=6 offset_y=-1 -> x=154 y=70
+I (1247454) Esp32cam:Main: Request recibida. Moviendo servos a X:154, Y:70
+I (1247464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1247594) Esp32cam:Server: Relative move: offset_x=6 offset_y=-1 -> x=160 y=69
+I (1247614) Esp32cam:Main: Request recibida. Moviendo servos a X:160, Y:69
+I (1247634) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1247734) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1247734) Esp32cam:Server: Relative move: offset_x=5 offset_y=0 -> x=165 y=69
+I (1247744) Esp32cam:Main: Request recibida. Moviendo servos a X:165, Y:69
+I (1247804) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1247864) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1247874) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=167 y=69
+I (1247884) Esp32cam:Main: Request recibida. Moviendo servos a X:167, Y:69
+I (1247954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1248004) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=166 y=69
+I (1248004) Esp32cam:Main: Request recibida. Moviendo servos a X:166, Y:69
+I (1248044) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1248114) Esp32cam:Server: Relative move: offset_x=-7 offset_y=0 -> x=159 y=69
+I (1248114) Esp32cam:Main: Request recibida. Moviendo servos a X:159, Y:69
+I (1248124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1248194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1248254) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=159 y=69
+I (1248264) Esp32cam:Main: Request recibida. Moviendo servos a X:159, Y:69
+I (1248264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1248324) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1248384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1248464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1248584) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1248664) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1248744) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=150 y=69
+I (1248744) Esp32cam:Main: Request recibida. Moviendo servos a X:150, Y:69
+I (1248754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1248824) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1248894) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1248894) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=141 y=69
+I (1248894) Esp32cam:Main: Request recibida. Moviendo servos a X:141, Y:69
+I (1248974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1249024) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=132 y=69
+I (1249034) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:69
+I (1249034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1249094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1249174) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1249174) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=123 y=69
+I (1249184) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1249314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1249314) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249314) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1249434) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249444) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1249544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1249554) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249554) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1249694) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249694) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249694) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1249784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1249854) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249854) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1249864) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1249934) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1249994) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1249994) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1250004) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1250134) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1250144) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1250164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1250304) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1250304) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1250304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1250434) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1250434) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1250464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250524) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1250574) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=123 y=69
+I (1250574) Esp32cam:Main: Request recibida. Moviendo servos a X:123, Y:69
+I (1250614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1250674) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1250714) Esp32cam:Server: Relative move: offset_x=8 offset_y=1 -> x=131 y=70
+I (1250724) Esp32cam:Main: Request recibida. Moviendo servos a X:131, Y:70
+I (1250744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1250824) Esp32cam:Server: Relative move: offset_x=8 offset_y=1 -> x=139 y=71
+I (1250834) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:71
+I (1250974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (1251034) Esp32cam:Server: Relative move: offset_x=7 offset_y=1 -> x=146 y=72
+I (1251034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1251044) Esp32cam:Main: Request recibida. Moviendo servos a X:146, Y:72
+I (1251124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1251184) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1251184) Esp32cam:Server: Relative move: offset_x=7 offset_y=1 -> x=153 y=73
+I (1251194) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:73
+I (1251244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1251324) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1251324) Esp32cam:Server: Relative move: offset_x=6 offset_y=1 -> x=159 y=74
+I (1251324) Esp32cam:Main: Request recibida. Moviendo servos a X:159, Y:74
+I (1251384) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1251454) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=153 y=74
+I (1251454) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1251464) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:74
+I (1251524) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1251594) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=153 y=74
+I (1251604) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:74
+I (1251604) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1251674) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1251724) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=153 y=74
+I (1251734) Esp32cam:Main: Request recibida. Moviendo servos a X:153, Y:74
+I (1251754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1251884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1251964) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1252064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1252154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1252274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1252354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1252484) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1252574) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1252774) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 150 ms
+I (1252864) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1253024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (1253154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1253234) Esp32cam:Server: Relative move: offset_x=-11 offset_y=1 -> x=142 y=75
+I (1253234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1253234) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:75
+I (1253364) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=142 y=75
+I (1253374) Esp32cam:Main: Request recibida. Moviendo servos a X:142, Y:75
+I (1253484) Esp32cam:Server: Relative move: offset_x=-7 offset_y=0 -> x=135 y=75
+I (1253494) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:75
+I (1253754) Esp32cam:Server: Relative move: offset_x=-7 offset_y=0 -> x=128 y=75
+I (1253764) Esp32cam:Main: Request recibida. Moviendo servos a X:128, Y:75
+I (1253884) Esp32cam:Server: Relative move: offset_x=-7 offset_y=-1 -> x=121 y=74
+I (1253884) Esp32cam:Main: Request recibida. Moviendo servos a X:121, Y:74
+I (1253994) Esp32cam:Server: Relative move: offset_x=-7 offset_y=-1 -> x=114 y=73
+I (1254004) Esp32cam:Main: Request recibida. Moviendo servos a X:114, Y:73
+I (1254134) Esp32cam:Server: Relative move: offset_x=-7 offset_y=0 -> x=107 y=73
+I (1254134) Esp32cam:Main: Request recibida. Moviendo servos a X:107, Y:73
+I (1254264) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=107 y=73
+I (1254274) Esp32cam:Main: Request recibida. Moviendo servos a X:107, Y:73
+I (1254394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 1110 ms
+I (1254394) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=107 y=73
+I (1254394) Esp32cam:Main: Request recibida. Moviendo servos a X:107, Y:73
+I (1254464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1254514) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=107 y=73
+I (1254524) Esp32cam:Main: Request recibida. Moviendo servos a X:107, Y:73
+I (1254544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1254614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1254634) Esp32cam:Server: Relative move: offset_x=-7 offset_y=0 -> x=100 y=73
+I (1254644) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1254704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1254774) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1254904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1254984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1255124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 90 ms
+I (1255234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1255324) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1255414) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1255544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1255624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1255744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1255844) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1255924) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1256054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1256144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1256154) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256164) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1256314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1256314) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256314) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1256434) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256444) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1256544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1256564) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256564) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1256694) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256694) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256724) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1256804) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1256814) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256814) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1256934) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1256934) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1256954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1257024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257054) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=100 y=73
+I (1257064) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:73
+I (1257094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257174) Esp32cam:Server: Relative move: offset_x=-1 offset_y=-2 -> x=99 y=71
+I (1257184) Esp32cam:Main: Request recibida. Moviendo servos a X:99, Y:71
+I (1257234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257314) Esp32cam:Server: Relative move: offset_x=0 offset_y=-2 -> x=99 y=69
+I (1257324) Esp32cam:Main: Request recibida. Moviendo servos a X:99, Y:69
+I (1257374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257434) Esp32cam:Server: Relative move: offset_x=0 offset_y=-2 -> x=99 y=67
+I (1257434) Esp32cam:Main: Request recibida. Moviendo servos a X:99, Y:67
+I (1257464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1257534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257564) Esp32cam:Server: Relative move: offset_x=0 offset_y=-1 -> x=99 y=66
+I (1257574) Esp32cam:Main: Request recibida. Moviendo servos a X:99, Y:66
+I (1257614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1257704) Esp32cam:Server: Relative move: offset_x=0 offset_y=-1 -> x=99 y=65
+I (1257714) Esp32cam:Main: Request recibida. Moviendo servos a X:99, Y:65
+I (1257784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 120 ms
+I (1257854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1257874) Esp32cam:Server: Relative move: offset_x=1 offset_y=1 -> x=100 y=66
+I (1257884) Esp32cam:Main: Request recibida. Moviendo servos a X:100, Y:66
+I (1257914) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1257994) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1257994) Esp32cam:Server: Relative move: offset_x=1 offset_y=1 -> x=101 y=67
+I (1257994) Esp32cam:Main: Request recibida. Moviendo servos a X:101, Y:67
+I (1258084) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1258154) Esp32cam:Server: Relative move: offset_x=1 offset_y=2 -> x=102 y=69
+I (1258154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258154) Esp32cam:Main: Request recibida. Moviendo servos a X:102, Y:69
+I (1258224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258294) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258294) Esp32cam:Server: Relative move: offset_x=1 offset_y=2 -> x=103 y=71
+I (1258294) Esp32cam:Main: Request recibida. Moviendo servos a X:103, Y:71
+I (1258364) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258414) Esp32cam:Server: Relative move: offset_x=1 offset_y=1 -> x=104 y=72
+I (1258424) Esp32cam:Main: Request recibida. Moviendo servos a X:104, Y:72
+I (1258434) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1258554) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=105 y=72
+I (1258554) Esp32cam:Main: Request recibida. Moviendo servos a X:105, Y:72
+I (1258564) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258634) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258694) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=106 y=72
+I (1258694) Esp32cam:Main: Request recibida. Moviendo servos a X:106, Y:72
+I (1258704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258774) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258824) Esp32cam:Server: Relative move: offset_x=1 offset_y=-1 -> x=107 y=71
+I (1258824) Esp32cam:Main: Request recibida. Moviendo servos a X:107, Y:71
+I (1258844) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258914) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1258934) Esp32cam:Server: Relative move: offset_x=1 offset_y=-1 -> x=108 y=70
+I (1258944) Esp32cam:Main: Request recibida. Moviendo servos a X:108, Y:70
+I (1259004) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1259074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259074) Esp32cam:Server: Relative move: offset_x=0 offset_y=-1 -> x=108 y=69
+I (1259074) Esp32cam:Main: Request recibida. Moviendo servos a X:108, Y:69
+I (1259144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259214) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259214) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=109 y=69
+I (1259214) Esp32cam:Main: Request recibida. Moviendo servos a X:109, Y:69
+I (1259374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (1259444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259444) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=109 y=70
+I (1259454) Esp32cam:Main: Request recibida. Moviendo servos a X:109, Y:70
+I (1259514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259574) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=109 y=71
+I (1259574) Esp32cam:Main: Request recibida. Moviendo servos a X:109, Y:71
+I (1259584) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259684) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=109 y=72
+I (1259694) Esp32cam:Main: Request recibida. Moviendo servos a X:109, Y:72
+I (1259714) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1259794) Esp32cam:Server: Relative move: offset_x=1 offset_y=1 -> x=110 y=73
+I (1259794) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1259804) Esp32cam:Main: Request recibida. Moviendo servos a X:110, Y:73
+I (1259894) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1259944) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=112 y=73
+I (1259954) Esp32cam:Main: Request recibida. Moviendo servos a X:112, Y:73
+I (1259964) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1260104) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=114 y=73
+I (1260104) Esp32cam:Main: Request recibida. Moviendo servos a X:114, Y:73
+I (1260124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1260204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260224) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=116 y=73
+I (1260234) Esp32cam:Main: Request recibida. Moviendo servos a X:116, Y:73
+I (1260264) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1260354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1260354) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=118 y=73
+I (1260354) Esp32cam:Main: Request recibida. Moviendo servos a X:118, Y:73
+I (1260434) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1260494) Esp32cam:Server: Relative move: offset_x=2 offset_y=0 -> x=120 y=73
+I (1260504) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:73
+I (1260514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260584) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260624) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=121 y=73
+I (1260624) Esp32cam:Main: Request recibida. Moviendo servos a X:121, Y:73
+I (1260654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1260814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1260824) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=120 y=73
+I (1260834) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:73
+I (1260874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1260944) Esp32cam:Server: Relative move: offset_x=-1 offset_y=0 -> x=119 y=73
+I (1260944) Esp32cam:Main: Request recibida. Moviendo servos a X:119, Y:73
+I (1260954) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1261064) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=117 y=73
+I (1261084) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:73
+I (1261084) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261214) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=115 y=73
+I (1261224) Esp32cam:Main: Request recibida. Moviendo servos a X:115, Y:73
+I (1261224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261294) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261354) Esp32cam:Server: Relative move: offset_x=-2 offset_y=0 -> x=113 y=73
+I (1261354) Esp32cam:Main: Request recibida. Moviendo servos a X:113, Y:73
+I (1261364) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261434) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261484) Esp32cam:Server: Relative move: offset_x=-1 offset_y=1 -> x=112 y=74
+I (1261484) Esp32cam:Main: Request recibida. Moviendo servos a X:112, Y:74
+I (1261504) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261664) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (1261714) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=112 y=75
+I (1261724) Esp32cam:Main: Request recibida. Moviendo servos a X:112, Y:75
+I (1261734) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261794) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1261844) Esp32cam:Server: Relative move: offset_x=0 offset_y=2 -> x=112 y=77
+I (1261864) Esp32cam:Main: Request recibida. Moviendo servos a X:112, Y:77
+I (1261874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261944) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1261974) Esp32cam:Server: Relative move: offset_x=0 offset_y=2 -> x=112 y=79
+I (1261974) Esp32cam:Main: Request recibida. Moviendo servos a X:112, Y:79
+I (1262014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1262084) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262094) Esp32cam:Server: Relative move: offset_x=1 offset_y=1 -> x=113 y=80
+I (1262094) Esp32cam:Main: Request recibida. Moviendo servos a X:113, Y:80
+I (1262154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262224) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=114 y=80
+I (1262224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262224) Esp32cam:Main: Request recibida. Moviendo servos a X:114, Y:80
+I (1262284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1262344) Esp32cam:Server: Relative move: offset_x=1 offset_y=0 -> x=115 y=80
+I (1262344) Esp32cam:Main: Request recibida. Moviendo servos a X:115, Y:80
+I (1262354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262424) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262464) Esp32cam:Server: Relative move: offset_x=2 offset_y=-1 -> x=117 y=79
+I (1262464) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:79
+I (1262494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1262594) Esp32cam:Server: Relative move: offset_x=2 offset_y=-2 -> x=119 y=77
+I (1262604) Esp32cam:Main: Request recibida. Moviendo servos a X:119, Y:77
+I (1262624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262694) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262724) Esp32cam:Server: Relative move: offset_x=2 offset_y=-2 -> x=121 y=75
+I (1262734) Esp32cam:Main: Request recibida. Moviendo servos a X:121, Y:75
+I (1262764) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262834) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262854) Esp32cam:Server: Relative move: offset_x=1 offset_y=-1 -> x=122 y=74
+I (1262854) Esp32cam:Main: Request recibida. Moviendo servos a X:122, Y:74
+I (1262904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1262974) Esp32cam:Server: Relative move: offset_x=0 offset_y=-1 -> x=122 y=73
+I (1262974) Esp32cam:Main: Request recibida. Moviendo servos a X:122, Y:73
+I (1262994) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1263064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263104) Esp32cam:Server: Relative move: offset_x=0 offset_y=1 -> x=122 y=74
+I (1263124) Esp32cam:Main: Request recibida. Moviendo servos a X:122, Y:74
+I (1263134) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263214) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1263234) Esp32cam:Server: Relative move: offset_x=-1 offset_y=2 -> x=121 y=76
+I (1263244) Esp32cam:Main: Request recibida. Moviendo servos a X:121, Y:76
+I (1263304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1263354) Esp32cam:Server: Relative move: offset_x=-2 offset_y=2 -> x=119 y=78
+I (1263364) Esp32cam:Main: Request recibida. Moviendo servos a X:119, Y:78
+I (1263374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263474) Esp32cam:Server: Relative move: offset_x=-1 offset_y=3 -> x=118 y=81
+I (1263484) Esp32cam:Main: Request recibida. Moviendo servos a X:118, Y:81
+I (1263514) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263584) Esp32cam:Server: Relative move: offset_x=-1 offset_y=4 -> x=117 y=85
+I (1263584) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1263584) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:85
+I (1263644) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1263714) Esp32cam:Server: Relative move: offset_x=0 offset_y=2 -> x=117 y=87
+I (1263724) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:87
+I (1263734) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1263814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1263844) Esp32cam:Server: Relative move: offset_x=3 offset_y=0 -> x=120 y=87
+I (1263854) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:87
+I (1263874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1263934) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1263984) Esp32cam:Server: Relative move: offset_x=4 offset_y=-3 -> x=124 y=84
+I (1263994) Esp32cam:Main: Request recibida. Moviendo servos a X:124, Y:84
+I (1264024) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1264094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264144) Esp32cam:Server: Relative move: offset_x=6 offset_y=-5 -> x=130 y=79
+I (1264154) Esp32cam:Main: Request recibida. Moviendo servos a X:130, Y:79
+I (1264164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264284) Esp32cam:Server: Relative move: offset_x=5 offset_y=-4 -> x=135 y=75
+I (1264294) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:75
+I (1264304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264394) Esp32cam:Server: Relative move: offset_x=4 offset_y=-3 -> x=139 y=72
+I (1264404) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1264444) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264524) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264664) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264664) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1264674) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1264734) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1264794) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1264864) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1264974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1265054) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1265154) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1265274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1265374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1265454) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1265524) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1265524) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1265534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1265604) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1265664) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1265674) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1265674) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1265754) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1265794) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1265794) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1265814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1265884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1265914) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1265924) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1265984) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1266044) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1266044) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1266064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1266124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1266164) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1266164) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1266194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1266274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1266294) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1266304) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1266344) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1266414) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1266424) Esp32cam:Server: Relative move: offset_x=0 offset_y=0 -> x=139 y=72
+I (1266434) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1266494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1266544) Esp32cam:Server: Relative move: offset_x=-2 offset_y=-2 -> x=137 y=70
+I (1266564) Esp32cam:Main: Request recibida. Moviendo servos a X:137, Y:70
+I (1266574) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1266644) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1266684) Esp32cam:Server: Relative move: offset_x=-2 offset_y=-2 -> x=135 y=68
+I (1266684) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:68
+I (1266704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1266784) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1266794) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-1 -> x=132 y=67
+I (1266804) Esp32cam:Main: Request recibida. Moviendo servos a X:132, Y:67
+I (1266854) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1266914) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1266924) Esp32cam:Server: Relative move: offset_x=-4 offset_y=-1 -> x=128 y=66
+I (1266924) Esp32cam:Main: Request recibida. Moviendo servos a X:128, Y:66
+I (1266994) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1267044) Esp32cam:Server: Relative move: offset_x=-4 offset_y=0 -> x=124 y=66
+I (1267064) Esp32cam:Main: Request recibida. Moviendo servos a X:124, Y:66
+I (1267064) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1267124) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1267174) Esp32cam:Server: Relative move: offset_x=-4 offset_y=2 -> x=120 y=68
+I (1267174) Esp32cam:Main: Request recibida. Moviendo servos a X:120, Y:68
+I (1267194) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1267254) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1267294) Esp32cam:Server: Relative move: offset_x=-3 offset_y=3 -> x=117 y=71
+I (1267304) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:71
+I (1267314) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1267394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1267474) Esp32cam:Server: Relative move: offset_x=0 offset_y=3 -> x=117 y=74
+I (1267474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1267484) Esp32cam:Main: Request recibida. Moviendo servos a X:117, Y:74
+I (1267554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1267604) Esp32cam:Server: Relative move: offset_x=2 offset_y=1 -> x=119 y=75
+I (1267614) Esp32cam:Main: Request recibida. Moviendo servos a X:119, Y:75
+I (1267624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1267704) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1267714) Esp32cam:Server: Relative move: offset_x=5 offset_y=0 -> x=124 y=75
+I (1267714) Esp32cam:Main: Request recibida. Moviendo servos a X:124, Y:75
+I (1267804) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1267864) Esp32cam:Server: Relative move: offset_x=5 offset_y=0 -> x=129 y=75
+I (1267864) Esp32cam:Main: Request recibida. Moviendo servos a X:129, Y:75
+I (1267874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1267934) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1267984) Esp32cam:Server: Relative move: offset_x=6 offset_y=-1 -> x=135 y=74
+I (1267994) Esp32cam:Main: Request recibida. Moviendo servos a X:135, Y:74
+I (1268014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1268074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1268114) Esp32cam:Server: Relative move: offset_x=5 offset_y=-1 -> x=140 y=73
+I (1268124) Esp32cam:Main: Request recibida. Moviendo servos a X:140, Y:73
+I (1268134) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1268224) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1268314) Esp32cam:Server: Relative move: offset_x=-1 offset_y=-1 -> x=139 y=72
+I (1268324) Esp32cam:Main: Request recibida. Moviendo servos a X:139, Y:72
+I (1268324) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1268394) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1268444) Esp32cam:Server: Relative move: offset_x=-3 offset_y=-1 -> x=136 y=71
+I (1268444) Esp32cam:Main: Request recibida. Moviendo servos a X:136, Y:71
+I (1268464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1268534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1268564) Esp32cam:Server: Relative move: offset_x=-8 offset_y=0 -> x=128 y=71
+I (1268574) Esp32cam:Main: Request recibida. Moviendo servos a X:128, Y:71
+I (1268594) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1268654) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1268684) Esp32cam:Server: Relative move: offset_x=-9 offset_y=-1 -> x=119 y=70
+I (1268684) Esp32cam:Main: Request recibida. Moviendo servos a X:119, Y:70
+I (1268724) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1268804) Esp32cam:Server: Relative move: offset_x=-9 offset_y=0 -> x=110 y=70
+I (1268804) Esp32cam:Main: Request recibida. Moviendo servos a X:110, Y:70
+I (1268814) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1268874) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1268944) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1268944) Esp32cam:Server: Relative move: offset_x=-8 offset_y=0 -> x=102 y=70
+I (1268954) Esp32cam:Main: Request recibida. Moviendo servos a X:102, Y:70
+I (1269014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1269064) Esp32cam:Server: Relative move: offset_x=-6 offset_y=0 -> x=96 y=70
+I (1269064) Esp32cam:Main: Request recibida. Moviendo servos a X:96, Y:70
+I (1269074) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1269144) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1269204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1269274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1269354) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1269474) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1269554) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1269614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1269774) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 110 ms
+I (1269884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1269964) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1270084) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1270174) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1270284) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1270374) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1270464) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1270544) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1270614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1270804) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 140 ms
+I (1270884) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1270944) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1271014) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1271094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1271164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1271234) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1271304) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1271414) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1271494) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1271624) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 80 ms
+I (1271714) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1271824) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1271904) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1271974) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1272034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1272114) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1272204) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 40 ms
+I (1272274) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1272334) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1272414) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1272534) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 70 ms
+I (1272614) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1272674) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1272744) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
+I (1272824) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 30 ms
+I (1272934) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 60 ms
+I (1273034) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 50 ms
+I (1273094) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1273164) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 10 ms
+I (1273244) Esp32cam:Server: LATENCIA - Captura: 0 ms | Envio TCP: 20 ms
